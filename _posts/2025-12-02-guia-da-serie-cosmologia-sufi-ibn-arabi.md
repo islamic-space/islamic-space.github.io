@@ -4,7 +4,7 @@ image: posts/guia-cosmologia-sufi.jpg
 title: "Guia da Série: Introdução à Cosmologia Sufi segundo Ibn ʿArabī"
 date: 2025-12-02 10:00:00 -0300
 seo_title: "Guia da Série sobre Cosmologia Sufi de Ibn ʿArabī e Cosmologia Científica"
-description: "Guia de leitura da série de artigos sobre a cosmologia sufi de Ibn ʿArabī em diálogo com a cosmologia científica moderna, apresentando a estrutura geral, os temas de cada capítulo e links para todos os textos."
+description: "Percurso completo de leitura: cinco capítulos introdutórios, sete estudos avançados, glossário e texto integral, com método, fontes e histórico da revisão editorial."
 keywords:
   - "cosmologia sufi"
   - "Ibn Arabi"
@@ -21,104 +21,115 @@ tags:
   - Cosmologia Sufi
   - Ibn Arabi
   - Série de Artigos
-summary: "Visão geral da série de artigos sobre a cosmologia sufi de Ibn ʿArabī, com referências à cosmologia científica e links para cada capítulo."
+summary: "Mapa dos 15 textos da coleção, orientações de estudo e distinções entre fonte, interpretação e analogia científica."
 lang: pt-BR
 ---
 
-### Sobre esta série
+# Como estudar a cosmologia de Ibn ʿArabī
 
-Esta série de artigos é fruto de um estudo maior sobre **Introdução à Cosmologia Científica e à Cosmologia Islâmica Sufi segundo Ibn ʿArabī**, publicado originalmente como um único texto extenso aqui no Islamic Space. Para facilitar a leitura, o conteúdo foi dividido e **aprimorado** em capítulos temáticos, cada um aprofundando um aspecto específico da cosmologia akbariana em diálogo com a cosmologia científica moderna.
+Esta coleção investiga a relação entre cosmos, existência, conhecimento e transformação humana em Ibn ʿArabī. O diálogo com a ciência contemporânea ajuda a esclarecer perguntas, mas não procura provar uma doutrina espiritual por meio da física nem atribuir ao autor medieval descobertas posteriores.
 
-Se, ao longo da leitura, algum termo técnico ou expressão árabe não estiver claro, você pode consultar o **[Glossário de Termos da Cosmologia Sufi segundo Ibn ʿArabī](/glossario-cosmologia-sufi-ibn-arabi/)**, preparado especialmente como apoio para esta série.
+O conjunto reúne **15 textos**: este guia, um glossário, cinco capítulos introdutórios, sete estudos avançados e uma exposição integral. Os endereços abaixo permitem percorrer todo o material sem depender de um calendário de publicações futuras.
 
-Em cada artigo da série você encontrará, logo na introdução, a referência a esta coleção de textos, lembrando que **todos eles derivam de um mesmo estudo de base**, ampliado com comentários, exemplos e conexões espirituais.
+## 1. Antes de começar: três distinções
 
-### Como está organizada a série
+**Dependência não é cronologia.** Investigar de que uma coisa depende para existir não equivale a descobrir sua idade ou o evento físico que a precedeu. A origem metafísica não é simplesmente um Big Bang situado mais longe no passado.
 
-A série está estruturada em seis artigos principais:
+**Imagem não é necessariamente irrealidade.** A imaginação em Ibn ʿArabī possui alcance maior que a fantasia privada. Isso não torna toda imagem mental um conhecimento verdadeiro: a interpretação exige discernimento.
 
-1. **Guia da Série: Introdução à Cosmologia Sufi segundo Ibn ʿArabī**  
-   Visão geral da proposta, orientações de leitura e resumo dos principais temas de cada artigo. É o texto que você está lendo agora.
+**Semelhança não é identidade.** “Tempo”, “luz” e “unidade” aparecem em contextos diferentes. A comparação só é útil quando define os termos e reconhece uma diferença que não pode apagar.
 
-2. **Artigo 1 – Introdução: Cosmologia Científica e Cosmologia Sufi**  
-   Apresenta o que é cosmologia na ciência moderna (especialmente Relatividade Geral e Big Bang) e o que é cosmologia na tradição sufi de Ibn ʿArabī, destacando os diferentes "lugares" de cada abordagem: a ciência responde ao **como** material, enquanto Ibn ʿArabī ilumina o **porquê** metafísico.
+Essas distinções orientam a leitura desde os capítulos básicos até o exame das aproximações com a mecânica quântica.
 
-3. **Artigo 2 – Fundamentos da Cosmologia Científica Moderna**  
-   Aprofunda os pilares da cosmologia física contemporânea: espaço-tempo relativístico, expansão do universo, Big Bang, estado inicial, estrutura em larga escala e alguns elementos de mecânica quântica. O foco aqui é criar uma base sólida para o leitor compreender melhor o contraste (e as convergências parciais) com a cosmologia sufi.
+## 2. Percurso introdutório
 
-4. **Artigo 3 – Estrutura da Cosmologia Sufi segundo Ibn ʿArabī**  
-   Apresenta a arquitetura espiritual do cosmos em Ibn ʿArabī: al-Ḥaqq (o Real), a "Nuvem" (al-ʿAmā’), o Intelecto Primeiro, a Alma Universal, o Corpo Universal, o Trono (al-ʿArsh), o Pedestal (al-Kursī), as esferas e céus, o mundo imaginal e o ser humano como microcosmo. Cada nível é lido como um **grau de presença e consciência**, não apenas como uma "camada" do universo.
+| Etapa | Texto | Pergunta orientadora |
+|---|---|---|
+| 1 | [Cosmologia científica e cosmologia sufi](/introducao-cosmologia-sufi-ibn-arabi/) | O que se investiga quando se pergunta pelo cosmos? |
+| 2 | [Fundamentos da cosmologia científica](/fundamentos-cosmologia-cientifica-e-dialogo-com-ibn-arabi/) | O que observações e modelos permitem afirmar? |
+| 3 | [Estrutura da cosmologia sufi](/estrutura-cosmologia-sufi-ibn-arabi/) | Como se articulam os esquemas de manifestação? |
+| 4 | [Tempo e recriação contínua](/tempo-e-recriacao-continua-em-ibn-arabi/) | O que significa existir sem autossubsistência a cada instante? |
+| 5 | [Unicidade e multiplicidade](/unicidade-e-multiplicidade-na-ontologia-akbariana/) | Como manter unidade, determinação e diferença? |
 
-5. **Artigo 4 – O Tempo em Ibn ʿArabī e a Recriação Contínua**  
-   Aprofunda a teoria do tempo em Ibn ʿArabī: tempo natural e para-natural, o instante indivisível (al-Zamān al-Fard), os "dias" divinos (circulados, retirados e entrelaçados), a criação em seis dias e o Sábado Eterno, e a doutrina central da **recriação contínua (tajdīd al-khalq)**. Aqui, a reflexão se aproxima de problemas da física contemporânea, sem confundir níveis: o objetivo não é fazer "fisica sufi", mas mostrar como uma metafísica rigorosa também pensa tempo e mudança.
+A ordem não é obrigatória. Quem procura a base filosófica pode começar pela ontologia e retornar à estrutura cósmica. Quem tem interesse em tempo deve ler a introdução antes de aproximar o instante criativo de grandezas físicas.
 
-6. **Artigo 5 – Unicidade e Multiplicidade: A Ontologia Akbariana da Existência**  
-   Examina a ontologia de fundo que sustenta toda a cosmologia de Ibn ʿArabī: unidade do Ser (wahdat al-wujūd), distinção entre necessário/possível/impossível, as entidades fixas (aʿyān thābita), a manifestação (tajallī), a multiplicidade como espelho do conhecimento divino e o papel do tempo como **interface entre o Uno e o múltiplo**.
+## 3. Ciclo avançado
 
-### Sugestão de rota de leitura
+| Etapa | Texto | Ganho de compreensão |
+|---|---|---|
+| 6 | [A física do tempo e o Sábado Eterno](/fisica-do-tempo-e-sabado-eterno/) | Distinguir tempo próprio, duração sentida e semana cósmica. |
+| 7 | [O mundo imaginal](/mundo-imaginal-e-sua-funcao-no-cosmos/) | Compreender khayāl, barzakh e os limites da interpretação de sonhos. |
+| 8 | [Astros e arquétipos](/astros-e-arquetipos-segundo-ibn-arabi/) | Separar contexto histórico, associação simbólica e causalidade. |
+| 9 | [Como ler as Futūḥāt al-Makkiyya](/analise-completa-de-futuhat-al-makkiyya/) | Situar temas cosmológicos numa obra de realização espiritual. |
+| 10 | [Cosmologia astral e zodíaco metafísico](/cosmologia-astral-e-zodiaco-metafisico/) | Distinguir signos, constelações e séries de correspondências. |
+| 11 | [Platão, Plotino e Suhrawardī](/estudos-comparativos-platao-plotino-suhrawardi/) | Comparar funções conceituais sem inventar equivalências ou influência. |
+| 12 | [Diálogos com a física quântica e a relatividade](/dialogos-avancados-fisica-quantica-e-relativistica/) | Examinar analogias sem convertê-las em provas experimentais. |
 
-Para quem está chegando agora aos temas de cosmologia e metafísica islâmica, recomenda-se a seguinte ordem de leitura:
+“Avançado” não significa detentor de um segredo inacessível. Indica maior exigência de discriminar argumentos, fontes e vocabulários. Esses textos devem tornar as perguntas mais precisas, não aumentar a autoridade de quem as formula.
 
-1. **Artigo 1 – Introdução: Cosmologia Científica e Cosmologia Sufi**  
-   Caminho de entrada, mostrando de forma didática o que cada perspectiva busca explicar.
+## 4. Materiais de apoio e exposição integral
 
-2. **Artigo 2 – Fundamentos da Cosmologia Científica Moderna**  
-   Faz um "alinhamento conceitual" sobre o universo físico segundo a ciência.
+- [Glossário comentado](/glossario-cosmologia-sufi-ibn-arabi/): traduções, funções conceituais e alertas de uso.
+- [Texto integral revisto](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo/): argumento contínuo, com contexto histórico, Nomes divinos, entidades fixas, imaginação, tempo e ética.
 
-3. **Artigo 3 – Estrutura da Cosmologia Sufi segundo Ibn ʿArabī**  
-   Introduz o mapa espiritual do cosmos, nível por nível.
+O texto integral não é uma edição crítica de Ibn ʿArabī. É uma síntese editorial que distingue fontes primárias, estudos acadêmicos e aplicações contemporâneas. Sua data original foi preservada; a revisão está registrada no histórico ao final do próprio texto.
 
-4. **Artigo 4 – O Tempo em Ibn ʿArabī e a Recriação Contínua**  
-   Mostra como o tempo, em Ibn ʿArabī, é uma categoria da percepção e da manifestação.
+## 5. Rotas por interesse
 
-5. **Artigo 5 – Unicidade e Multiplicidade: A Ontologia Akbariana da Existência**  
-   Fecha o ciclo, reunindo cosmologia, tempo e ontologia numa visão mais ampla do Ser.
+### Existência e filosofia
 
-Se você desejar um mergulho mais direto na **metafísica do tempo**, pode ler primeiro o Artigo 4, voltando depois aos demais para ver como essa visão se articula com o conjunto da cosmologia sufi.
+Leia ontologia, estrutura e comparação filosófica. Mantenha uma pergunta constante: algo precisa ser independente para ser real? Compare a resposta com a distinção entre modelo e imagem em Platão, processão em Plotino e manifestação em Ibn ʿArabī.
 
-### Relação com o texto completo
+### Tempo e ciência
 
-O estudo original, publicado como um texto único, permanece disponível como **referência integral** para quem deseja ver o argumento contínuo, com todas as citações encadeadas. Você pode lê-lo como [texto completo](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo-sem-acento/). Esta série de artigos:
+Leia fundamentos científicos, recriação, Sábado Eterno e diálogo avançado. Registre separadamente o que é resultado observacional, hipótese física e interpretação metafísica. A pergunta “o tempo é real?” muda de sentido conforme o contexto.
 
-- organiza o material em blocos temáticos;
-- aprofunda algumas explicações e exemplos;
-- facilita a leitura semanal, devocional e de estudo.
+### Símbolo e experiência
 
-Assim, você pode acompanhar a série aos poucos — como um percurso espiritual-intelectual — sem perder o fio da exposição acadêmica.
+Leia imaginal, astros e zodíaco. Diferencie experiência, interpretação e uso prático. Um símbolo pode orientar uma reflexão sem autorizar previsões ou decisões sobre outras pessoas.
 
-### Referências bibliográficas
+### Leitura religiosa e ética
 
-- **Ibn ʿArabī – Time and Cosmology** – Mohamed Haj Yousef. [Disponível na Amazon](https://www.amazon.com/Ibn-Arab%C3%AE-Cosmology-Culture-Civilization/dp/0415664012).
-- **Time and Eternity: Exploring God’s Relationship to Time** – William Lane Craig. [Disponível na Amazon](https://www.amazon.com/Time-Eternity-Exploring-Gods-Relationship/dp/1581342411).
-- **Mystical Astrology According to Ibn ʿArabi** – Titus Burckhardt. [Disponível na Amazon](https://www.amazon.com/Mystical-Astrology-According-Arabi-Burckhardt/dp/1887752439).
-- **Introduction to Astronomy and Cosmology** – Ian Morison. [Disponível na Amazon](https://www.amazon.com/Introduction-Astronomy-Cosmology-Manchester-Physics/dp/0470033339).
+Comece pela introdução e pelo texto integral, com atenção a taḥqīq, condição de servo e distinção entre ocorrência e aprovação moral. O estudo da manifestação não deve apagar responsabilidade, culto ou cuidado com quem sofre.
 
-### Links para os artigos da série
+## 6. Como organizar um grupo de estudo
 
-Abaixo, os links diretos para cada texto, conforme o calendário de publicação semanal:
+Para cada encontro, escolha uma pergunta e uma seção curta. Peça a cada participante que traga uma definição, uma dificuldade e uma consequência prática. Não é necessário concordar com uma interpretação para reconstruí-la honestamente.
 
-- **Artigo 1 – Introdução: Cosmologia Científica e Cosmologia Sufi**  
-  Publicação prevista: *09/12/2025*  
-  [/introducao-cosmologia-sufi-ibn-arabi/](/introducao-cosmologia-sufi-ibn-arabi/)
+Use uma ficha com quatro campos:
 
-- **Artigo 2 – Fundamentos da Cosmologia Científica Moderna**  
-  Publicação prevista: *16/12/2025*  
-  [/fundamentos-cosmologia-cientifica-e-dialogo-com-ibn-arabi/](/fundamentos-cosmologia-cientifica-e-dialogo-com-ibn-arabi/)
+1. **Texto:** qual passagem está sendo examinada?
+2. **Fonte:** é Ibn ʿArabī, um tradutor, um pesquisador ou uma aplicação editorial?
+3. **Argumento:** o que permite passar da premissa à conclusão?
+4. **Limite:** o que a passagem não autoriza afirmar?
 
-- **Artigo 3 – Estrutura da Cosmologia Sufi segundo Ibn ʿArabī**  
-  Publicação prevista: *23/12/2025*  
-  [/estrutura-cosmologia-sufi-ibn-arabi/](/estrutura-cosmologia-sufi-ibn-arabi/)
+Ao final, procure uma diferença entre duas interpretações. Isso evita que o estudo se torne apenas repetição de fórmulas como “tudo é um”. A pluralidade de leituras não dispensa critérios; torna mais necessário explicitar de onde cada afirmação vem.
 
-- **Artigo 4 – O Tempo em Ibn ʿArabī e a Recriação Contínua**  
-  Publicação prevista: *30/12/2025*  
-  [/tempo-e-recriacao-continua-em-ibn-arabi/](/tempo-e-recriacao-continua-em-ibn-arabi/)
+## 7. Fontes e mediações
 
-- **Artigo 5 – Unicidade e Multiplicidade: A Ontologia Akbariana da Existência**  
-  Publicação prevista: *06/01/2026*  
-  [/unicidade-e-multiplicidade-na-ontologia-akbariana/](/unicidade-e-multiplicidade-na-ontologia-akbariana/)
+A síntese de William Chittick na [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/ibn-arabi/) orienta a distinção entre o autor e sua recepção. Para a organização das *Futūḥāt*, o estudo específico remete a James Winston Morris e Stephen Hirtenstein, identificando limites de acesso.
 
-### Próximo artigo da série
+Mohamed Haj Yousef é uma referência especializada para a discussão de tempo, mas seu **Modelo da Mônada Única** deve permanecer identificado como proposta contemporânea. Não representa automaticamente consenso acadêmico nem teoria física confirmada. Titus Burckhardt oferece uma leitura tradicionalista do simbolismo astral, também distinta de uma edição das fontes.
 
-O próximo texto é o **Artigo 1 – Introdução: Cosmologia Científica e Cosmologia Sufi**, que apresenta o panorama inicial das duas perspectivas sobre o universo e prepara o terreno para os capítulos seguintes:
+Para ciência, a coleção recorre a materiais institucionais da NASA e à apresentação dos experimentos de Bell pelo Nobel. Esses textos não são usados para validar ontologias religiosas. Os livros indicados como aprofundamento não são apresentados como integralmente cotejados nesta revisão.
 
-➡️ [/introducao-cosmologia-sufi-ibn-arabi/](/introducao-cosmologia-sufi-ibn-arabi/)
+## 8. Diagnóstico e revisão editorial de 2026
+
+A revisão encontrou problemas de natureza diferente, que exigiam tratamentos diferentes:
+
+| Grupo | Estado encontrado | Tratamento editorial |
+|---|---|---|
+| Futūḥāt, zodíaco, comparação filosófica e diálogo avançado com física | Esboços com marcadores de desenvolvimento no lugar de conteúdo | Reconstrução em ensaios com argumentos, exemplos, referências e limites. |
+| Imaginal e astros | Instruções de redação remanescentes e atribuições pouco delimitadas | Desenvolvimento conceitual e identificação de associações editoriais. |
+| Introdução, fundamentos, estrutura, tempo e ontologia | Textos desenvolvidos, mas com simplificações e analogias excessivas | Correção de conceitos, ampliação e remissões a fontes. |
+| Texto integral | Referências vazias, citações sem localização e alegações indevidas de solução de problemas físicos | Reorganização crítica, substituição por paráfrases identificadas e ampliação histórica e ética. |
+| Guia e glossário | Guia incompleto, links inconsistentes e definições que pediam precisão | Inventário completo e revisão terminológica. |
+
+A revisão não se limita a acrescentar palavras: remove certezas indevidas e torna explícitas perguntas antes encobertas. Não equivale a auditoria filológica integral de manuscritos ou a validação experimental das propostas discutidas.
+
+## Referências de partida
+
+- CHITTICK, William C. [Ibn ‘Arabī](https://plato.stanford.edu/entries/ibn-arabi/).
+- NASA. [Overview — Universe](https://science.nasa.gov/universe/overview/).
+- NOBEL PRIZE. [Physics 2022 — Popular information](https://www.nobelprize.org/prizes/physics/2022/popular-information/).
+- YOUSEF, Mohamed Haj. [The Taken-out Days](https://www.singlemonad.com/articles/the_taken_out_days.php).

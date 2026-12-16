@@ -24,9 +24,10 @@ summary: "Mapa da estrutura da cosmologia sufi de Ibn ʿArabī, apresentando os 
 lang: pt-BR
 ---
 
+
 ### Esta leitura faz parte de uma série
 
-Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi/). Cada texto aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral da série, consulte o **Guia da Série**:
+Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo/). Cada texto aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral da série, consulte o **Guia da Série**:
 
 [Guia da Série](/guia-da-serie-cosmologia-sufi-ibn-arabi/)
 
@@ -38,7 +39,7 @@ Para facilitar a leitura dos termos árabes e dos conceitos técnicos aqui apres
 
 A cosmologia de Ibn ʿArabī é, ao mesmo tempo, **um modelo metafísico do universo** e **um mapa espiritual do caminho humano**. Ela descreve níveis da realidade que vão desde o Ser absoluto (al-Ḥaqq) até o mundo sensível, passando por domínios intermediários como a Nuvem (al-ʿAmā’), o Intelecto Primeiro, a Alma Universal, o Corpo Universal, o Trono, o Pedestal e o mundo imaginal (ʿĀlam al-Mithāl).
 
-Cada um desses níveis não é um "lugar" físico, mas um **domínio ontológico** e um **grau de determinação da manifestação**. Ao percorrê-los, não estamos desenhando um mapa astronômico, e sim um **mapa da presença divina no cosmos**.
+Esses esquemas articulam domínios ontológicos, imagens escriturais e elementos da astronomia medieval. Não convém reduzi-los nem a uma astronomia atual nem a estados psicológicos: para o autor, o cosmos não é simplesmente uma metáfora interior. A exposição abaixo é um mapa didático, não uma sequência única e exaustiva de todos os seus esquemas.
 
 ---
 
@@ -46,7 +47,7 @@ Cada um desses níveis não é um "lugar" físico, mas um **domínio ontológico
 
 Tudo começa — e, em certo sentido, tudo termina — em **al-Ḥaqq**, o Real. Ibn ʿArabī parte de uma premissa radical:
 
-> **Só há o Ser (al-Wujūd). Tudo o mais é manifestação.**
+Em síntese editorial: a existência criada depende do Real e não o esgota. Não se trata de uma citação literal nem da identificação irrestrita de cada objeto com Deus.
 
 O Real é:
 
@@ -65,31 +66,25 @@ Essa visão sustenta a doutrina da **unidade do Ser** (de que falaremos mais adi
 
 O primeiro "véu" onde o Real se deixa entrever enquanto possibilidade de criação é o que Ibn ʿArabī chama de **al-ʿAmā’**, frequentemente traduzido como "Nuvem" ou "Neblina" metafísica.
 
-Essa Nuvem não é matéria, não é espírito, não é espaço, não é tempo. É, como explica Mohamed Haj Yousef, o **campo da indeterminação absoluta**:
+A Nuvem pertence à interpretação akbariana de um relato tradicional e se relaciona ao vocabulário do Sopro do Todo-Misericordioso. Sua função deve ser reconstruída no contexto de cada passagem: não basta defini-la como indeterminação absoluta e colocá-la numa linha cronológica antes do universo.
 
-- não possui forma nem dimensão;
-- não admite ainda distinção entre sujeito e objeto;
-- é o **domínio onde todas as formas possíveis estão latentes**, ainda não diferenciadas.
+A imagem permite tematizar receptividade e manifestação sem supor matéria prévia independente de Deus. “Pré-cósmico” indica aqui uma prioridade de princípio, não necessariamente um período datável. Não se reproduz uma tradução literal do relato sem identificar sua edição e suas variantes.
 
-Ibn ʿArabī cita um hadith:
-
-> "Deus estava em uma Nuvem; não havia ar acima dela nem abaixo dela."
-
-A linguagem é simbólica, mas aponta para uma **realidade pré-cósmica** em que o Ser absoluto se mostra numa modalidade de **potência ilimitada de manifestação**.
+Também não se deve identificar a Nuvem com a própria Essência divina, com um reservatório físico de partículas ou com o vácuo quântico. A analogia moderna pode sugerir uma pergunta, mas não estabelece identidade conceitual.
 
 ---
 
 ## 3.3. O Intelecto Primeiro (al-ʿAql al-Awwal)
 
-A primeira determinação verdadeira que emerge da Nuvem é o **Intelecto Primeiro (al-ʿAql al-Awwal)**, também chamado de **Intelecto Universal** ou **Pena Suprema (al-Qalam)**.
+Em um dos esquemas de apresentação da criação, o **Intelecto Primeiro (al-ʿAql al-Awwal)** corresponde à **Pena (al-Qalam)**. A linguagem de primeira criação deve ser lida no contexto de cada esquema; não significa que o Intelecto seja a própria onisciência divina ou uma determinação intrínseca da Essência.
 
 Esse Intelecto:
 
 - recebe imediatamente o conhecimento divino;
-- contém em si **todas as formas e determinações possíveis** do cosmos;
-- funciona como uma espécie de "programação" arquetípica da criação.
+- possui função de determinação sintética na ordem criada;
+- corresponde à imagem da Pena, em relação à recepção pela Tábua.
 
-Ibn ʿArabī recorre à metáfora de um **erudito que guarda em si todo conhecimento possível**: do mesmo modo, o Intelecto Universal detém, em seu modo próprio, toda a estrutura da realidade que se manifestará nos níveis subsequentes.
+A imagem de um conhecimento sintético pode ajudar didaticamente, desde que não se atribua ao intelecto criado a abrangência ilimitada da ciência divina. Metáforas como “programa” ou “programação” são aproximações modernas, não descrições literais do autor.
 
 ---
 
@@ -128,15 +123,11 @@ Ele é a **matriz metafísica** de tudo o que, mais tarde, será percebido como 
 
 ## 3.6. O Trono (al-ʿArsh) e o Pedestal (al-Kursī)
 
-Acima do Corpo Universal e imediatamente abaixo do plano mais abrangente da manifestação estão duas esferas simbólicas fundamentais: o **Trono (al-ʿArsh)** e o **Pedestal (al-Kursī)**.
+O **Trono (al-ʿArsh)** e o **Pedestal (al-Kursī)** articulam imagens corânicas de abrangência e governo. Não constituem dois degraus que possam ser simplesmente inseridos “acima” da corporeidade e “abaixo” de Deus, pois isso confundiria princípio ontológico, extensão corpórea e linguagem teológica.
 
 ### 3.6.1. O Trono Divino (al-ʿArsh)
 
-O Trono é descrito como **a mais ampla abrangência da criação manifestada**. Ele:
-
-- contém tudo o que existe;
-- simboliza a **Totalidade da Existência**;
-- está associado à **Misericórdia que envolve e sustenta o cosmos**.
+O Trono se associa à abrangência cósmica e à **Misericórdia que envolve a criação**. Essa abrangência não significa conter o próprio Real, nem autoriza definir o Trono como soma indiferenciada de todo existente. Seu lugar deve ser reconstruído dentro do esquema cosmológico em questão.
 
 O Alcorão afirma:
 
@@ -146,11 +137,7 @@ Na leitura akbariana, isso não significa que Deus "ocupa um lugar", mas que **o
 
 ### 3.6.2. O Pedestal (al-Kursī)
 
-O Pedestal está "dentro" do Trono, representando um patamar mais específico:
-
-- a **ordem das leis**;
-- a **estabilidade da criação**;
-- a **base das determinações naturais**.
+O Pedestal se relaciona à abrangência dos céus e da terra em Alcorão 2:255. As imagens de interioridade e abrangência pertencem ao esquema estudado. A associação com ordem e estabilidade pode orientar uma exposição didática, mas não significa que *kursī* seja simplesmente a palavra árabe para leis físicas.
 
 O Alcorão diz:
 
@@ -164,11 +151,14 @@ Ibn ʿArabī explica que o Pedestal contém **as esferas espirituais e materiais
 
 A partir do Pedestal, as **esferas cósmicas** se desdobram em uma ordem que remete, em parte, ao modelo astronômico clássico:
 
-1. **Esferas espirituais superiores**;
-2. **Esferas dos astros "errantes" (Lua, Mercúrio, Vênus, Sol, Marte, Júpiter, Saturno)**;
+Na descrição geocêntrica tradicional, uma leitura do centro para fora distingue:
+
+1. **Domínio sublunar**, com os elementos tradicionais;
+2. **Lua, Mercúrio, Vênus, Sol, Marte, Júpiter e Saturno**, nessa ordem;
 3. **Esfera das estrelas fixas**;
-4. **Esfera "sem estrelas"**, limite do cosmos sensível;
-5. **Esferas sublunares**, ligadas aos elementos (fogo, ar, água, terra).
+4. **Esfera exterior sem estrelas**, em esquemas que a incluem.
+
+Essa orientação evita misturar uma enumeração do interior para fora com outra do superior para o inferior. Sol e Lua integram os astros errantes históricos, não a categoria moderna de planeta.
 
 Para Ibn ʿArabī, porém, essas esferas não são principalmente objetos de astronomia física. Elas são **símbolos de graus de ser e de luz**:
 
@@ -247,9 +237,43 @@ O próximo texto é o **Artigo 4 – O Tempo em Ibn ʿArabī e a Recriação Con
 
 [O Tempo em Ibn ʿArabī e a Recriação Contínua](/tempo-e-recriacao-continua-em-ibn-arabi/)
 
-### Referências bibliográficas
+## 3.11. Por que há mais de um mapa?
 
-- **Ibn ʿArabī – Time and Cosmology** – Mohamed Haj Yousef. [Disponível na Amazon](https://www.amazon.com/Ibn-Arab%C3%AE-Cosmology-Culture-Civilization/dp/0415664012).
-- **Time and Eternity: Exploring God’s Relationship to Time** – William Lane Craig. [Disponível na Amazon](https://www.amazon.com/Time-Eternity-Exploring-Gods-Relationship/dp/1581342411).
-- **Mystical Astrology According to Ibn ʿArabi** – Titus Burckhardt. [Disponível na Amazon](https://www.amazon.com/Mystical-Astrology-According-Arabi-Burckhardt/dp/1887752439).
-- **Introduction to Astronomy and Cosmology** – Ian Morison. [Disponível na Amazon](https://www.amazon.com/Introduction-Astronomy-Cosmology-Manchester-Physics/dp/0470033339).
+Um mapa de rios e um mapa de estradas podem descrever a mesma região sem dividir o território da mesma maneira. Analogamente, os esquemas cosmológicos de Ibn ʿArabī destacam relações diferentes: saber e recepção, articulação e palavra, corporeidade e movimento, síntese humana e retorno.
+
+A analogia não prova o sistema, mas evita exigir que todos os seus esquemas se encaixem numa única lista rígida. É necessário perguntar qual problema uma passagem investiga. Quando a pergunta muda, a organização pode mudar sem que isso constitua simples desatenção do autor.
+
+O vocabulário das presenças, desenvolvido e sistematizado na tradição posterior, oferece outro exemplo. Não devemos tratar toda organização em cinco domínios como tabela textual fixa do próprio Ibn ʿArabī. A recepção com al-Qūnawī e outros intérpretes precisa ser distinguida da composição original.
+
+## 3.12. O Sopro do Todo-Misericordioso e a articulação das formas
+
+Na analogia da fala, palavras determinadas aparecem no sopro. Uma palavra possui forma e sentido, mas não esgota a possibilidade de falar. O **Sopro do Todo-Misericordioso** permite pensar a manifestação como articulação diferenciada, vinculada à generosidade do existir.
+
+Chittick descreve um dos esquemas akbarianos como correspondência entre níveis de existência e as vinte e oito letras árabes. A relação não transforma letras em partículas nem demonstra que qualquer conjunto de 28 elementos seja equivalente a qualquer outro. A estrutura precisa ser reconstruída, não apenas admirada pelo número.
+
+A referência ao Sopro não atribui órgãos a Deus. Ela torna pensáveis continuidade de dependência e diversidade de formas. Nesse sentido, complementa a imagem da Pena e da Tábua: uma enfatiza articulação, outra inscrição e recepção.
+
+## 3.13. O que uma escada abreviada deixa de fora
+
+A passagem didática de Intelecto a Alma e Corpo não reproduz todos os princípios discutidos em esquemas mais detalhados. Natureza, matéria e forma não são detalhes dispensáveis quando a questão é compreender a corporeidade. A lista introdutória deve ser usada como orientação, não como inventário exaustivo.
+
+Também é preciso distinguir o Trono relacionado à abrangência cósmica de uma afirmação de que ele contenha absolutamente todo existente, inclusive o Real. Não se coloca Deus “dentro” de uma esfera maior. E definir o Pedestal como lugar das leis naturais é uma aproximação interpretativa, não tradução literal do termo corânico.
+
+No mundo imaginal, por sua vez, a mediação não precisa ser imaginada como uma casca espacial situada entre duas outras. O *barzakh* é importante justamente por unir e distinguir. A relação entre espírito e forma pode ser investigada sem desenhar uma localização astronômica para cada conceito.
+
+## 3.14. Antropologia: síntese não é superioridade automática
+
+O ser humano reúne capacidades de percepção, imaginação e entendimento. A doutrina do ser humano completo, porém, não afirma que todos realizem automaticamente essa amplitude. A referência profética e a disciplina espiritual distinguem possibilidade e realização.
+
+A síntese do cosmos não justifica dominar outros seres como se fossem irrelevantes. Se conhecer significa reconhecer direitos e relações, a ampliação do conhecimento aumenta a responsabilidade. O cuidado com o mundo não é um apêndice sentimental acrescentado ao mapa: é consequência de recusar a autossuficiência do eu.
+
+**Exercício de leitura:** escolha Pena, Sopro e espelho. Para cada imagem, escreva qual relação ela esclarece e qual erro surgiria se fosse tomada literalmente. Depois pergunte por que as três são necessárias, em vez de procurar uma imagem que elimine todas as demais.
+
+### Referências comentadas
+
+- CHITTICK, William C. [Ibn ‘Arabī](https://plato.stanford.edu/entries/ibn-arabi/), especialmente seções 2.1, 4 e 6.3: fala, determinações e presenças.
+- CHITTICK, William C. *The Self-Disclosure of God* (1998). Bibliografia de aprofundamento da cosmologia.
+- YOUSEF, Mohamed Haj. *Ibn ʿArabī: Time and Cosmology* (2007). Leitura especializada, a ser distinguida de um esquema único consensual.
+- [Como ler as Futūḥāt](/analise-completa-de-futuhat-al-makkiyya/). Percurso interno da coleção para contextualizar os temas na obra.
+
+As analogias explicativas são editoriais, não citações literais sem localização. Para as distinções de vocabulário, retorne ao [glossário](/glossario-cosmologia-sufi-ibn-arabi/).

@@ -25,9 +25,10 @@ summary: "Exposição da ontologia de Ibn ʿArabī — unidade do Ser e multipli
 lang: pt-BR
 ---
 
+
 ### Esta leitura faz parte de uma série
 
-Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi/). Cada texto aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral da série, consulte o **Guia da Série**:
+Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo/). Cada texto aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral da série, consulte o **Guia da Série**:
 
 [/guia-da-serie-cosmologia-sufi-ibn-arabi/](/guia-da-serie-cosmologia-sufi-ibn-arabi/)
 
@@ -48,7 +49,7 @@ Essa relação não é uma oposição simétrica, mas uma **assimetria estrutura
 
 ## 5.1. Unidade do Ser (Wahdat al-Wujūd)
 
-Embora a expressão **"Wahdat al-Wujūd"** (Unidade do Ser) não tenha sido cunhada pelo próprio Ibn ʿArabī, ela resume bem sua doutrina. Em linhas gerais, ela afirma que:
+A expressão **waḥdat al-wujūd** (unidade da existência) tornou-se um rótulo de recepção e controvérsia. Como observa Chittick, Ibn ʿArabī não a empregou como nome de sua doutrina. Sua utilidade depende, portanto, de não reduzir toda a obra a uma fórmula posterior. Em linhas gerais, ela afirma que:
 
 > **Existe um único Ser real — Deus — e tudo mais é manifestação contingente desse Ser.**
 
@@ -97,22 +98,21 @@ Um conceito-chave da ontologia akbariana é o de **aʿyān thābita**, as "entid
 - não existem no sentido criado, mas possuem **realidade enquanto possíveis conhecidos por Deus**;
 - podem ou não ser atualizadas na existência.
 
-A manifestação no cosmos é, então, a **atualização temporal** dessas possibilidades eternas. Em cada instante, o Real "escolhe" quais possibilidades serão trazidas à existência e quais permanecerão apenas como possibilidades conhecidas.
+A manifestação torna patentes as determinações das coisas conhecidas por Deus. Contudo, dizer que as entidades fixas simplesmente “saem” do conhecimento e passam a existir é impreciso: enquanto entidades fixas, não adquirem existência independente. Elas designam determinações do conhecido; a existência manifestada não as transforma em substâncias eternas rivais de Deus. A linguagem de escolha não deve sugerir deliberação sucessiva ou aquisição de informações no conhecimento divino.
 
 ---
 
 ## 5.4. Manifestação (tajallī) e Nomes Divinos
 
-O processo pelo qual o Real se torna visível na multiplicidade é chamado **tajallī** (auto-manifestação). Ibn ʿArabī distingue, entre outros, dois grandes modos de tajallī:
-
-- **Tajallī da Essência (tajallī dhātī)**: absolutamente transcendente, sem relação direta com as criaturas;
-- **Tajallī dos Nomes e Ações (tajallī ṣifātī e afʿālī)**: é aqui que a multiplicidade aparece.
+O tornar-se patente de uma manifestação é chamado **tajallī** (autodesvelamento). O vocabulário de Essência, atributos, Nomes e ações recebe desenvolvimentos diferentes na tradição. Não basta dividi-lo em duas caixas rígidas: a Essência não é circunscrita por uma forma conhecida, enquanto os Nomes permitem articular relações reconhecíveis sem se tornarem entidades autônomas.
 
 Cada ser no cosmos é, de certo modo, uma **função de um ou mais Nomes Divinos**. Por exemplo:
 
-- se Deus é "Aquele que dá forma" (al-Muṣawwir), devem existir formas;
-- se Deus é "O Vivificante" (al-Muḥyī), devem aparecer seres vivos;
-- se Deus é "O Sábio" (al-Ḥakīm), a ordem do cosmos manifesta sabedoria.
+- formas podem ser reconhecidas em relação ao Nome **al-Muṣawwir**, Aquele que dá forma;
+- a vida remete ao Nome **al-Muḥyī**, o Vivificante;
+- a inteligibilidade da ordem permite uma leitura em relação a **al-Ḥakīm**, o Sábio.
+
+Essas relações não significam que Deus dependa de produzir uma criatura particular para adquirir uma perfeição que antes lhe faltava.
 
 A multiplicidade das criaturas é, portanto, a **multiplicidade das formas pelas quais os Nomes Divinos se refletem**.
 
@@ -138,9 +138,7 @@ A multiplicidade, longe de ser um "defeito", é condição para que o conhecimen
 
 ## 5.6. Tensão entre Uno e múltiplo
 
-A relação entre unidade e multiplicidade em Ibn ʿArabī pode ser condensada em uma fórmula célebre:
-
-> **O Real é o cosmos, mas o cosmos não é o Real.**
+A relação entre unidade e multiplicidade exige distinguir perspectivas. A fórmula **“Ele/não Ele”**, discutida por Chittick, ajuda a reconhecer manifestação sem identidade irrestrita. Não convém substituí-la por uma frase de efeito que faça do Real e do cosmos termos simplesmente equivalentes.
 
 Isso significa:
 
@@ -213,9 +211,50 @@ Para retomar o percurso desde o início, você pode voltar ao **Guia da Série**
 
 [/guia-da-serie-cosmologia-sufi-ibn-arabi/](/guia-da-serie-cosmologia-sufi-ibn-arabi/)
 
-### Referências bibliográficas
+## 5.9. Por que “Ele/não Ele” exige duas perspectivas
 
-- **Ibn ʿArabī – Time and Cosmology** – Mohamed Haj Yousef. [Disponível na Amazon](https://www.amazon.com/Ibn-Arab%C3%AE-Cosmology-Culture-Civilization/dp/0415664012).
-- **Time and Eternity: Exploring God’s Relationship to Time** – William Lane Craig. [Disponível na Amazon](https://www.amazon.com/Time-Eternity-Exploring-Gods-Relationship/dp/1581342411).
-- **Mystical Astrology According to Ibn ʿArabi** – Titus Burckhardt. [Disponível na Amazon](https://www.amazon.com/Mystical-Astrology-According-Arabi-Burckhardt/dp/1887752439).
-- **Introduction to Astronomy and Cosmology** – Ian Morison. [Disponível na Amazon](https://www.amazon.com/Introduction-Astronomy-Cosmology-Manchester-Physics/dp/0470033339).
+Quando uma coisa é considerada enquanto existente, sua dependência remete ao Real. Quando é considerada enquanto esta forma determinada, limitada e distinta de outras, não pode ser identificada irrestritamente com o ilimitado. A dupla perspectiva não autoriza contradições indiferenciadas: exige explicitar sob qual aspecto se afirma ou se nega uma relação.
+
+*Tanzīh*, incomparabilidade, impede aprisionar o Real numa criatura. *Tashbīh*, reconhecimento de semelhança e proximidade, impede tornar todos os sinais incapazes de remeter ao fundamento. O pensamento perde algo decisivo quando escolhe apenas um desses polos.
+
+A imagem do espelho ajuda: o reflexo torna algo presente sem ser o próprio objeto refletido. Entretanto, não é um diagrama completo de Deus e do mundo. Um espelho físico tem material, superfície e posição; projetar todos esses atributos na analogia produziria novos erros.
+
+## 5.10. Fixidez do conhecido e novidade da manifestação
+
+Há uma tensão fecunda entre entidades fixas e manifestações sempre novas. A palavra “fixas” não descreve pequenos objetos imóveis fora do tempo; indica a determinação das coisas enquanto conhecidas. A novidade do aparecer não implica que Deus aprenda algo ou reveja um plano.
+
+Também não se deve imaginar as entidades fixas como um armazém do qual algumas peças são retiradas para se tornarem reais. A metáfora do estoque obscurece justamente a relação que o conceito tenta pensar: determinação sem autossubsistência. O conhecido não constitui uma segunda divindade nem uma matéria que imponha externamente seus limites a Deus.
+
+Essa distinção é importante na comparação com Platão. Pode haver semelhança na pergunta pela inteligibilidade, mas não identidade automática entre Formas e entidades fixas. O [estudo comparativo](/estudos-comparativos-platao-plotino-suhrawardi/) examina o alcance e o limite desse paralelo.
+
+## 5.11. Existência de um ato não é aprovação moral
+
+Uma objeção inevitável surge: se tudo depende do Real, como distinguir justiça e injustiça? A dependência ontológica de um acontecimento não implica sua aprovação normativa. Chittick destaca a distinção entre o comando que dá existência e o comando religioso que orienta a conduta.
+
+Uma agressão pode acontecer e continuar exigindo reprovação e reparação. Reconhecer sua ocorrência não a transforma em bem. Confundir esses registros faria da cosmologia uma justificativa do poder e retiraria da vítima o direito de nomear o dano.
+
+O mesmo vale para a liberdade. Conhecimento e coerção não são conceitos idênticos. As relações entre determinação, vontade e responsabilidade exigem análise própria; não são resolvidas simplesmente pela frase “tudo está escrito”. Intenção, capacidade e circunstâncias permanecem relevantes na avaliação de atos humanos.
+
+## 5.12. Perfeição humana e condição de servo
+
+A amplitude humana de reconhecer Nomes e relações não torna cada indivíduo automaticamente perfeito. *Al-insān al-kāmil* designa realização, não apenas pertença à espécie. A dimensão profética da noção deve ser preservada, sobretudo sua referência muḥammadiana.
+
+Perfeição não significa independência diante de Deus. Ao contrário, o reconhecimento da condição de servo impede interpretar a realização como autodeificação. Também impede atribuir a um mestre uma autoridade ilimitada acima da crítica de seus atos.
+
+Se conhecer implica dar a cada coisa seu direito, a consequência prática não é dissolver diferenças, mas responder melhor a elas. A fragilidade do outro exige cuidado; uma obrigação exige cumprimento; um limite exige reconhecimento. A unidade não dispensa essa multiplicidade concreta de deveres.
+
+### Perguntas para leitura crítica
+
+1. Qual a diferença entre dependência e inexistência?
+2. Por que uma entidade fixa não é simplesmente uma substância eterna?
+3. O que a metáfora do espelho revela e o que não consegue explicar?
+4. Por que uma explicação ontológica não resolve sozinha o problema do sofrimento?
+5. Como distinguir realização espiritual e pretensão de autoridade pessoal?
+
+### Referências comentadas
+
+- CHITTICK, William C. [Ibn ‘Arabī](https://plato.stanford.edu/entries/ibn-arabi/), seções 3–4, 5.3 e 6: dupla perspectiva, entidades fixas, dois comandos e perfeição humana.
+- CHITTICK, William C. *The Sufi Path of Knowledge* (1989); *The Self-Disclosure of God* (1998). Aprofundamento bibliográfico, não cotejo integral realizado nesta revisão.
+- IBN ʿARABĪ. *Fuṣūṣ al-Ḥikam* e *al-Futūḥāt al-Makkiyya*. Fontes primárias: ao citar literalmente, registrar edição, capítulo, volume e página disponíveis.
+
+Este artigo encerra o percurso introdutório, não a coleção. Continue no [ciclo avançado](/guia-da-serie-cosmologia-sufi-ibn-arabi/) para estudar tempo, imaginal e comparações filosóficas.

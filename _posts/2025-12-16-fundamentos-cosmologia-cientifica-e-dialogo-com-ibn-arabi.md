@@ -25,9 +25,10 @@ summary: "Apresentação didática dos fundamentos da cosmologia científica mod
 lang: pt-BR
 ---
 
+
 ### Esta leitura faz parte de uma série
 
-Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi/). Cada texto aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral da série, consulte o **Guia da Série**:
+Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo/). Cada texto aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral da série, consulte o **Guia da Série**:
 
 [Guia da Série](/guia-da-serie-cosmologia-sufi-ibn-arabi/)
 
@@ -85,7 +86,7 @@ A noção de um **tempo absoluto, uniforme e independente** é abandonada. O tem
 
 A física moderna também questiona a ideia de um "espaço vazio" no sentido forte. Mesmo onde não há partículas materiais, há **campos quânticos** em flutuação. O "vácuo" deixa de ser um nada absoluto e passa a ser **um domínio de potenciais físicos**.
 
-Esse ponto é particularmente interessante para o diálogo com Ibn ʿArabī, que falará de uma realidade pré-cósmica chamada **al-ʿAmā’ ("Nuvem")**, na qual todas as formas estão latentes antes de qualquer determinação. A analogia é apenas sugestiva — não se trata de identificar a Nuvem com o vácuo quântico —, mas ajuda a treinar o olhar para níveis de realidade que não se reduzem ao que é imediatamente visível.
+O vácuo físico não deve ser confundido com o nada metafísico nem identificado à **Nuvem (al-ʿamāʾ)** discutida na cosmologia akbariana. Um estado de campos já pressupõe uma estrutura teórica e leis; a imagem da Nuvem pertence a outro problema de manifestação e receptividade. O fato de ambos não serem objetos visíveis ordinários não estabelece uma equivalência.
 
 ---
 
@@ -122,7 +123,7 @@ O modelo do Big Bang não é apenas uma narrativa imaginativa; ele é sustentado
 
 ### 2.4.1. O tempo teve um começo?
 
-No quadro padrão da cosmologia, o **tempo físico** começa com o Big Bang. Perguntas como "o que havia antes do Big Bang?" se tornam ambíguas, pois o próprio parâmetro "antes/depois" supõe uma métrica temporal que **não se aplica** fora do processo de expansão do universo.
+O modelo do Big Bang quente descreve a evolução a partir de uma fase primordial quente e densa; não demonstra, por si só, o começo absoluto do tempo. A extrapolação clássica até uma singularidade indica limites da descrição. Perguntar por uma fase anterior exige especificar o modelo e sua validade, e não apenas declarar a pergunta sem sentido.
 
 Filósofos e físicos têm proposto diversos modelos para lidar com essa questão, como, por exemplo, a **proposta do "não-limite" (no-boundary)** de Hartle e Hawking, na qual o universo inicial não teria uma borda temporal no sentido clássico. Mas, do ponto de vista existencial, permanece a pergunta: **por que há algo em vez de nada?**
 
@@ -190,9 +191,57 @@ O próximo texto é o **Artigo 3 – Estrutura da Cosmologia Sufi segundo Ibn ʿ
 
 [Artigo 3 – Estrutura da Cosmologia Sufi segundo Ibn ʿArabī](/estrutura-cosmologia-sufi-ibn-arabi/)
 
-### Referências bibliográficas
+## 2.8. O que os dados testam e o que permanece aberto
 
-- **Ibn ʿArabī – Time and Cosmology** – Mohamed Haj Yousef. [Disponível na Amazon](https://www.amazon.com/Ibn-Arab%C3%AE-Cosmology-Culture-Civilization/dp/0415664012).
-- **Time and Eternity: Exploring God’s Relationship to Time** – William Lane Craig. [Disponível na Amazon](https://www.amazon.com/Time-Eternity-Exploring-Gods-Relationship/dp/1581342411).
-- **Mystical Astrology According to Ibn ʿArabi** – Titus Burckhardt. [Disponível na Amazon](https://www.amazon.com/Mystical-Astrology-According-Arabi-Burckhardt/dp/1887752439).
-- **Introduction to Astronomy and Cosmology** – Ian Morison. [Disponível na Amazon](https://www.amazon.com/Introduction-Astronomy-Cosmology-Manchester-Physics/dp/0470033339).
+Um modelo cosmológico não é confirmado por uma única observação sugestiva. Sua força depende de explicar conjuntos de dados independentes com parâmetros consistentes. A expansão, as propriedades da radiação cósmica de fundo, as abundâncias de elementos leves e a formação de estruturas se restringem mutuamente.
+
+A radiação cósmica de fundo que observamos foi liberada quando o universo se tornou transparente, aproximadamente 380 mil anos após o começo da evolução descrita pelo modelo usual. Não é uma imagem de um instante zero. As pequenas diferenças de temperatura e suas estatísticas informam sobre condições e processos anteriores.
+
+A concordância da nucleossíntese também precisa ser qualificada: o problema da abundância de lítio impede falar em sucesso perfeito de todos os elementos. Reconhecer uma dificuldade específica não apaga as evidências do quadro geral, assim como o êxito do quadro não autoriza omitir dificuldades.
+
+### Matéria escura e energia escura
+
+**Matéria escura** designa matéria inferida principalmente por seus efeitos gravitacionais em diferentes escalas. **Energia escura** nomeia o componente associado, no modelo cosmológico usual, à expansão acelerada. Os termos não são equivalentes entre si e não significam “substância espiritual invisível”.
+
+A natureza física desses componentes permanece objeto de investigação. A abertura de uma pergunta não deve ser usada como prova de uma resposta metafísica particular. “Ainda não sabemos” é uma descrição legítima do estado da pesquisa, não uma lacuna a preencher por associação verbal.
+
+### Inflação e Big Bang quente
+
+A inflação propõe uma fase primordial de expansão acelerada que pode explicar características das condições iniciais. Seus mecanismos são investigados e não devem ser apresentados com exatamente o mesmo estatuto que a detecção da radiação de fundo.
+
+É igualmente impreciso descrever o Big Bang como uma explosão em um espaço externo. A expansão cosmológica diz respeito à evolução de distâncias em grandes escalas. Sistemas ligados, como átomos e sistemas planetários, não precisam acompanhar essa expansão como marcas pintadas num balão.
+
+## 2.9. Distância, observação e história
+
+Observar longe significa receber luz emitida no passado, mas o tempo de viagem da luz e a distância atual da fonte não são grandezas idênticas num universo em expansão. Uma distância citada sem indicar sua definição pode produzir uma imagem enganosa do tamanho do universo observável.
+
+Por isso, as escalas exemplificadas acima devem ser lidas como aproximações didáticas, não como uma régua única para todos os contextos. “Universo observável” tampouco significa necessariamente a totalidade do que existe. Limites de observação e limites ontológicos são conceitos diferentes.
+
+Historicamente, a narrativa também merece nuance. A cosmologia científica não surgiu do nada no século XX, e sociedades antigas e medievais não foram blocos intelectualmente imóveis. A modernidade transformou métodos, teorias e instrumentos, mas não inventou a observação dos céus. A relação hoje chamada Hubble–Lemaître condensa uma história que envolve teoria, medições e trabalho de vários pesquisadores.
+
+## 2.10. Três falsas equivalências a evitar
+
+| Expressão física | O que não se pode deduzir |
+|---|---|
+| Vácuo quântico | Que a física tenha explicado o nada metafísico ou identificado a Nuvem akbariana. |
+| Quantização de certos observáveis | Que todo tempo seja composto de passos indivisíveis ou que o universo “pisque”. |
+| Correlações de emaranhamento | Que se transmitam mensagens controláveis acima da velocidade da luz ou que uma experiência mística tenha sido comprovada. |
+
+Na formulação usual da mecânica quântica, o tempo é contínuo. Discretizar energia em certos sistemas não implica discretizar todas as grandezas. Programas de pesquisa sobre espaço-tempo discreto precisam ser apresentados como tais, não como consequência automática de qualquer experimento quântico.
+
+O vácuo, por sua vez, é um estado físico definido numa teoria, não o nada absoluto. Compará-lo à Nuvem pode mais confundir que esclarecer, porque já pressupõe campos, estrutura e leis que não correspondem ao problema metafísico em questão.
+
+## 2.11. O que esse cuidado oferece ao diálogo espiritual
+
+Uma leitura religiosa pode reconhecer o cosmos como sinal sem transformar cada descoberta em uma previsão escondida num texto antigo. O assombro não depende de falsa antecipação científica. Ele pode crescer com a precisão: compreender o que se sabe, como se sabe e onde a investigação continua.
+
+A dependência ontológica, discutida nos próximos capítulos, não pretende calcular a temperatura da radiação de fundo. Inversamente, uma medição cosmológica não decide sozinha o sentido último da existência. A boa comparação preserva essas diferenças antes de buscar aproximações.
+
+**Exercício:** classifique três afirmações como observação, modelo ou interpretação. Depois pergunte qual evidência poderia contrariar cada uma. Se uma afirmação mudou de categoria no meio do argumento, identifique onde ocorreu a passagem.
+
+### Referências comentadas
+
+- NASA. [Overview — Universe](https://science.nasa.gov/universe/overview/) e [Early Universe — Webb](https://science.nasa.gov/mission/webb/early-universe/). História cósmica, recombinação e questões abertas.
+- NOBEL PRIZE. [Physics 2022 — Popular information](https://www.nobelprize.org/prizes/physics/2022/popular-information/). Contexto dos testes de Bell e do emaranhamento.
+- MORISON, Ian. *Introduction to Astronomy and Cosmology*. Bibliografia de aprofundamento.
+- CHITTICK, William C. [Ibn ‘Arabī](https://plato.stanford.edu/entries/ibn-arabi/). Referência para distinguir a investigação akbariana do panorama físico.

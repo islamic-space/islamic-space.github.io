@@ -4,7 +4,7 @@ image: posts/tempo-recriacao-cosmo.jpg
 title: "O Tempo em Ibn ʿArabī e a Recriação Contínua do Cosmos"
 date: 2025-12-30 10:00:00 -0300
 seo_title: "O Tempo em Ibn ʿArabī e a Doutrina da Recriação Contínua (Tajdīd al-Khalq)"
-description: "Exposição da teoria do tempo em Ibn ʿArabī — tempo natural e para-natural, instante indivisível, dias divinos e Sábado Eterno — e da doutrina da recriação contínua do cosmos."
+description: "Tempo relacional, renovação da criação e semana cósmica em Ibn ʿArabī, distinguindo fundamentos textuais, interpretação de Yousef e analogias contemporâneas."
 keywords:
   - "tempo em Ibn Arabi"
   - "recriacao continua"
@@ -21,186 +21,117 @@ tags:
   - Cosmologia Sufi
   - Ibn Arabi
   - Filosofia do Tempo
-summary: "Análise da concepção de tempo em Ibn ʿArabī e da doutrina da recriação contínua do cosmos, em diálogo indireto com questões da física moderna."
+summary: "Estudo do tempo como relação, da singularidade da manifestação e dos dias cósmicos, com limites explícitos para analogias físicas."
 lang: pt-BR
 ---
 
-### Esta leitura faz parte de uma série
+# Tempo e renovação: o que significa existir agora?
 
-Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo/). Cada texto aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral da série, consulte o **Guia da Série**:
+Uma coisa pode continuar existindo sem possuir em si a razão dessa continuidade? A pergunta conduz ao centro da reflexão de Ibn ʿArabī sobre o tempo. Seu interesse não se limita à sensação de passagem: envolve a dependência da criação, a ordenação dos acontecimentos e a novidade de cada manifestação.
 
-[/guia-da-serie-cosmologia-sufi-ibn-arabi/](/guia-da-serie-cosmologia-sufi-ibn-arabi/)
+Este é o quarto capítulo do [percurso introdutório](/guia-da-serie-cosmologia-sufi-ibn-arabi/). O [texto integral](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo/) apresenta o argumento completo; o [glossário](/glossario-cosmologia-sufi-ibn-arabi/) esclarece a terminologia. As exposições especializadas da semana cósmica abaixo são identificadas como leitura de Mohamed Haj Yousef, não como resumo consensual de toda a obra.
 
-Se algum conceito de tempo, expressão árabe ou termo técnico aparecer de forma densa, você pode recorrer ao **[Glossário de Termos da Cosmologia Sufi segundo Ibn ʿArabī](/glossario-cosmologia-sufi-ibn-arabi/)**, que acompanha esta série como material de apoio.
+## 1. Tempo não é uma coisa ao lado das coisas
 
----
+Negar que o tempo subsista como uma entidade independente não equivale a negar mudanças, ordem ou medida. Uma relação não precisa ser uma substância para ser significativa. A distância entre duas cidades, por exemplo, não é uma terceira cidade; isso não a torna arbitrária.
 
-# 4. O Tempo em Ibn ʿArabī: Dias Divinos, Instantes e a Recriação Contínua
+Essa analogia é editorial, mas ajuda a compreender o problema. Quando chamamos um acontecimento de anterior a outro, estabelecemos uma relação. Quando medimos um intervalo, relacionamos mudanças a uma regularidade escolhida. O movimento celeste oferece ritmos para contar, sem que o tempo precise ser imaginado como um recipiente vazio que flui por trás de tudo.
 
-A concepção de **tempo** desenvolvida por Ibn ʿArabī é uma das mais originais da tradição islâmica. Em contraste com a visão científica moderna, que trata o tempo como dimensão física ligada ao espaço e às equações de movimento, Ibn ʿArabī o entende como **uma categoria da percepção** e da **manifestação**.
+Por isso, resumir o pensamento akbariano a “a mente humana inventa o tempo” é insuficiente. A imaginação tem uma função mais ampla em sua ontologia, e a dependência de uma relação não significa que cada indivíduo possa decretar sua própria ordem dos acontecimentos.
 
-Para ele, o tempo:
+### 1.1. Tempo natural e para-natural
 
-- não é uma entidade que exista por si mesma;
-- é uma maneira de **ordenar os eventos da criação**;
-- expressa, de forma velada, o **ritmo da ação contínua do Real** no cosmos.
+Yousef destaca distinções entre o tempo vinculado aos movimentos naturais e outras relações temporais discutidas para além dessa medida. “Para-natural” é uma convenção de tradução e exposição; não significa automaticamente tempo psicológico.
 
----
+A diferença entre uma hora medida e uma hora sentida pode servir de preparação pedagógica, mas não esgota uma cosmologia que discute almas, esferas e atividade divina. Também seria anacrônico atribuir ao autor medieval, sem demonstração textual, a explicação heliocêntrica moderna dos ciclos que ele descreve.
 
-## 4.1. Tempo como construção da alma
+## 2. Renovação da criação e não repetição
 
-Conforme sistematiza Mohamed Haj Yousef, Ibn ʿArabī afirma que **o tempo não existe como substância separada**. Ele é uma **necessidade da alma** para organizar a percepção de mudanças.
+A doutrina de **tajdīd al-khalq** afirma a renovação da criação. Sua importância está em deslocar a criação de um episódio remoto para uma relação sempre atual. Um ser dependente não se torna autossuficiente apenas por ter existido no instante anterior.
 
-Ibn ʿArabī distingue, entre outros aspectos:
+A exposição de Chittick liga essa renovação ao princípio de que não há repetição no autodesvelamento divino. A semelhança de formas pode sustentar o reconhecimento de continuidade, mas não transforma duas manifestações em um mesmo acontecimento numericamente repetido.
 
-- **Tempo natural (az-zamān aṭ-ṭabīʿī)**: ligado aos ciclos astronômicos — rotação da Terra, movimento dos céus, sucessão de dias e noites;
-- **Tempo para-natural (az-zamān al-ghayr ṭabīʿī)**: ligado à atividade intelectiva da Alma Universal e à **imaginação** humana.
+Considere uma árvore. Reconhecemos a mesma árvore através de mudanças de folhas, crescimento e estações. Esse reconhecimento não exige que todas as suas condições materiais permaneçam idênticas. A imagem ajuda a separar identidade reconhecida e imutabilidade absoluta; não pretende demonstrar biologicamente a metafísica de Ibn ʿArabī.
 
-Podemos resumir assim:
+### 2.1. O horizonte corânico
 
-- o tempo natural mede **ciclos físicos**;
-- o tempo para-natural mede a **relação entre o observador e esses ciclos**.
+Alcorão 55:29, sobre a atividade divina em cada dia, e 50:15, sobre uma nova criação, integram o horizonte de leitura da renovação. É importante distinguir o versículo, sua tradução e sua elaboração por um intérprete.
 
-Na prática, isso significa que o tempo é sempre **tempo percebido**. Não há um tempo neutro fluindo "por trás" das coisas; há, antes, um **ato divino contínuo**, que a alma apreende como sucessão e organiza sob a forma de passado, presente e futuro.
+A referência ao Alcorão não autoriza apresentar toda descrição moderna do instante como se estivesse literalmente formulada nele. Uma interpretação pode ser coerente e fecunda sem eliminar a necessidade de demonstrar seus passos.
 
----
+## 3. Instante singular: intensidade ontológica, não frequência medida
 
-## 4.2. O instante indivisível (al-Zamān al-Fard)
+A linguagem do **instante singular**, frequentemente apresentada como *al-zamān al-fard*, sublinha a indivisibilidade de um ato de manifestação em exposições especializadas. Não fornece por si uma unidade em segundos, uma taxa de atualização cósmica ou uma frequência observada.
 
-O conceito-chave para compreender o tempo em Ibn ʿArabī é o de **instante indivisível** (al-Zamān al-Fard, "o tempo singular").
+Falar em criação e extinção pode esclarecer a não autossubsistência das formas. Mas a imagem não exige concluir que detectaremos uma alternância periódica entre universo e nada. Um intervalo mensurável de inexistência já pressuporia um quadro temporal cuja relação com a tese precisaria ser explicada.
 
-Para ele, **o tempo verdadeiro não é um fluxo contínuo, mas uma sucessão de instantes atômicos**. Cada instante:
+A metáfora dos quadros de um filme tem utilidade limitada: distingue aparência de continuidade e sucessão de imagens. Tem também um risco: introduz projetor, tela e velocidade, convertendo uma relação ontológica em mecanismo físico sem argumento adicional.
 
-- contém uma **criação completa** do universo;
-- é único e irrepetível;
-- não pode ser subdividido.
+## 4. Dias circulados, retirados e entrelaçados
 
-Daí decorre uma afirmação decisiva:
+A exposição de Yousef não apresenta apenas três palavras para durações diferentes. Ela reconstrói relações entre dia, noite, regências planetárias e ordenação dos acontecimentos, com apoio em passagens das obras de Ibn ʿArabī.
 
-> Em cada instante, todo o universo é criado e, em seguida, inteiramente extinto.
+### 4.1. Dias circulados
 
-O tempo, portanto, não "corre"; ele **pulsa**. O que chamamos de duração é uma **síntese que a alma faz** de uma sequência de instantes criativos.
+São os dias na ordem cíclica ordinariamente observada. Essa dimensão organiza a experiência recorrente de noite e dia e a sequência semanal. “Cíclico” não significa que todos os acontecimentos retornem numericamente idênticos: a regularidade do ciclo e a singularidade do que ocorre nele são questões distintas.
 
-Essa perspectiva ressoa, em nível metafísico, com certos debates da física moderna sobre a discretização do tempo e da energia. Mas, para Ibn ʿArabī, o ponto não é físico, e sim **ontológico e espiritual**: mostrar a dependência radical do cosmos em relação ao ato criador divino.
+### 4.2. Dias retirados
 
----
+A discussão se liga à interpretação de Alcorão 36:37, sobre retirar o dia da noite. Na apresentação consultada, a pergunta é qual período diurno se relaciona a qual noite, considerando as regências de suas primeiras horas.
 
-## 4.3. Três tipos de "dias" divinos
+Portanto, “retirado” não deve ser definido simplesmente como um bloco isolado destinado a cada evento. O argumento envolve correspondências específicas, que não podem ser reconstruídas apenas pelo significado português do adjetivo. Não oferecemos uma forma árabe presumida sem cotejo textual.
 
-Para explicar como a experiência de duração emerge a partir de instantes indivisíveis, Ibn ʿArabī descreve uma complexa teoria dos **"dias" divinos**. Ele distingue, entre outros, três tipos principais:
+### 4.3. Dias entrelaçados
 
-1. **Dias circulados (al-Ayyām al-Dā’ira)**  
-   São os dias que se **repetem ciclicamente**, desenhando os grandes ciclos do cosmos:
+O entrelaçamento diz respeito à articulação dessas relações e à organização das horas. A linguagem corânica de inserção da noite no dia e do dia na noite participa desse horizonte interpretativo. Não é equivalente a superposição quântica ou a várias dimensões temporais fisicamente demonstradas.
 
-   - ciclos planetários;
-   - ciclos dos céus;
-   - ciclos cosmológicos de longa duração.
+A utilidade da distinção é perceber que “dia” pode ter mais de uma função num argumento cosmológico. Sua dificuldade exige consultar a exposição completa e seus diagramas, em vez de substituir o estudo por um resumo que parece mais claro precisamente porque removeu as relações essenciais.
 
-2. **Dias retirados (al-Ayyām al-Mukhtaṣa)**  
-   São dias **"extraídos" do fluxo circular** para constituir eventos específicos. Cada acontecimento singular no universo possui o seu "dia retirado", ou seja, um bloco de criação associado à sua manifestação.
+## 5. Seis dias e Sábado Eterno
 
-3. **Dias entrelaçados (al-Ayyām al-Mutadākhila)**  
-   São aqueles em que diferentes "dias retirados" se **combinam e se sobrepõem**, dando origem à complexidade de nossa experiência temporal. É por causa desse entrelaçamento que temos a sensação de uma **continuidade rica**, em vez de simples repetição mecânica.
+Na reconstrução de Yousef, os seis dias de preparação e o sábado de manifestação articulam a semana cósmica. Essa interpretação procura relacionar a criação em seis dias à renovação que se torna patente para as criaturas.
 
-Essa arquitetura dos "dias" permite a Ibn ʿArabī articular, em nível metafísico, o que a física moderna apenas constata em nível fenomenal: o tempo não é uma linha homogênea, mas envolve **ritmos, ciclos e estruturas múltiplas**.
+Não se trata de calcular uma idade astronômica nem de apresentar uma sequência de sete datas terrestres. O sábado também não é a própria imutabilidade da Essência divina: pertence ao esquema discutido de manifestação. Confundir os planos apagaria a distinção entre fundamento e mundo manifestado.
 
----
+É igualmente importante não importar a ideia de fadiga. Alcorão 50:38 afirma a criação sem cansaço. O esquema dos dias não exige que Deus deixe de agir depois de um esforço, e 55:29 impede reduzir a atividade divina a um passado encerrado.
 
-## 4.4. Criação em seis dias e o Sábado Eterno
+Para desenvolver essa questão, leia [A física do tempo e o Sábado Eterno](/fisica-do-tempo-e-sabado-eterno/).
 
-O Alcorão afirma que Deus criou os céus e a terra em **seis dias** (por exemplo, 7:54 e 25:59). Ibn ʿArabī interpreta esses "dias" de maneira profundamente metafísica:
+## 6. Identidade, causalidade e regularidade
 
-- **os seis dias** correspondem a **etapas ontológicas** da preparação da criação;
-- o **sétimo dia**, chamado "Sábado Eterno" (Yawm as-Sabt), é o **"dia" em que a criação nos aparece**.
+Se tudo é renovado, por que reconhecemos leis e pessoas? A doutrina não precisa negar a regularidade do aparecer para negar autonomia ontológica. Uma ordem pode ser efetiva e ainda assim dependente.
 
-Em outras palavras:
+Isso exige distinguir níveis de explicação. A investigação de condições naturais, como temperatura e água no crescimento de uma planta, não se torna inútil porque se afirma dependência do Real. O princípio metafísico não substitui a descrição dos processos, e reconhecer processos não demonstra sua autossuficiência última.
 
-- os seis dias pertencem a um plano **além do tempo fenomenal**;
-- o sétimo dia é o plano em que percebemos o fluxo do mundo — aquilo que chamamos de **história, mudança, duração**.
+Também não é correto deduzir que a unidade da fonte proíba toda causalidade derivada. Essa conclusão exigiria argumentos adicionais sobre o estatuto das causas. A linguagem de dependência não resolve automaticamente todas as divergências filosóficas e teológicas sobre causalidade.
 
-Ibn ʿArabī afirma que **os seis dias estão sempre acontecendo**, a cada instante, "por trás do véu". O Sábado Eterno é o **horizonte estável** em que a criação se mostra, sempre nova, à consciência.
+## 7. O diálogo com a física: perguntas, não atalhos
 
----
+A relatividade distingue tempos próprios acumulados por relógios ao longo de trajetórias. A experiência de uma espera longa é um fenômeno psicológico. A não autossubsistência do tempo é uma questão ontológica. É possível colocá-las em diálogo sem tratá-las como uma única tese.
 
-## 4.5. A recriação contínua (tajdīd al-khalq)
+Da mesma forma, a quantização de certos observáveis não prova a granularidade do tempo, e o emaranhamento não demonstra uma atualização metafísica universal. Uma aproximação séria pergunta o que cada teoria mede, pressupõe e explica.
 
-No coração da cosmologia de Ibn ʿArabī está a doutrina da **recriação contínua** (tajdīd al-khalq). Ela pode ser resumida assim:
+O [estudo avançado de física](/dialogos-avancados-fisica-quantica-e-relativistica/) examina esses limites. O Modelo da Mônada Única é apresentado ali como proposta contemporânea de Yousef, não como solução experimental estabelecida de problemas quânticos.
 
-> O cosmos não foi criado uma única vez no passado; ele é **criado e extinto inteiramente a cada instante**.
+## 8. Consequências espirituais sem apagar responsabilidades
 
-Essa visão se apoia em diferentes fontes:
+A renovação pode inspirar gratidão: existir não é uma posse definitiva. Pode inspirar arrependimento: o presente não é apenas repetição obrigatória do erro anterior. E pode inspirar atenção: a familiaridade não esgota aquilo que uma situação permite reconhecer.
 
-- indicações alcorânicas, como o versículo: *"A cada dia Ele está em um assunto"* (55:29);
-- reflexões metafísicas sobre a **contingência** das criaturas (elas não podem manter-se por si mesmas);
-- experiência mística, na qual o santo percebe a **renovação perpétua** do ser.
+Mas isso não elimina os efeitos do passado. Promessas, dívidas e danos não desaparecem porque o instante é novo. A responsabilidade exige memória, reparação e planejamento, não apenas concentração no agora.
 
-Consequências dessa doutrina:
+Tampouco a reflexão deve ser usada para dizer a quem sofre que sua ansiedade é uma ilusão sem fundamento. A vida espiritual e o cuidado concreto devem colaborar. O reconhecimento da dependência é convite à humildade, não julgamento sobre a intensidade da fé de outra pessoa.
 
-- não há **continuidade ontológica** absoluta entre um instante e outro; há, antes, uma **fidelidade da Misericórdia**, que recria o cosmos de forma ordenada;
-- o que chamamos de "lei da natureza" é, na verdade, **constância da Vontade divina** na maneira de recriar o universo;
-- o passado, enquanto tal, **não existe mais**; o que permanece é a **memória** na alma e o **efeito** de atos já extintos.
+### Questões para estudo
 
-Essa maneira de ver abre um horizonte novo para pensar questões como **mudança**, **identidade**, **causalidade** e **milagre**, sem negar a regularidade observada pela ciência, mas situando-a num quadro ontológico mais amplo.
+- Uma relação precisa ser substância para ser real?
+- O que distingue renovação de repetição?
+- Qual parte da metáfora do filme ajuda e qual introduz hipóteses indevidas?
+- Por que a novidade do presente não cancela uma obrigação assumida ontem?
 
----
+## Referências e continuidade
 
-## 4.6. Tempo como relatividade ontológica
+- CHITTICK, William C. [Ibn ‘Arabī](https://plato.stanford.edu/entries/ibn-arabi/), especialmente seções 2.1 e 3. Renovação, autodesvelamento e ontologia.
+- YOUSEF, Mohamed Haj. [The Taken-out Days](https://www.singlemonad.com/articles/the_taken_out_days.php) e [The Intertwined Days](https://www.singlemonad.com/articles/the_intertwined_days.php). Fontes da reconstrução interpretativa discutida; não evidência experimental.
+- YOUSEF, Mohamed Haj. *Ibn ʿArabī: Time and Cosmology* (2007). Bibliografia de aprofundamento.
 
-Enquanto a Relatividade Geral fala de **relatividade física** do tempo (dependente da velocidade e da gravidade), Ibn ʿArabī fala de uma **relatividade ontológica**:
-
-- cada **nível de existência** possui seu próprio "dia" e seu próprio ritmo;
-- cada **esfera celeste** tem uma medida de tempo distinta;
-- cada **alma** percebe o tempo de acordo com seu grau de purificação e de proximidade com o Real.
-
-Assim:
-
-- o tempo dos anjos não é o tempo dos homens;
-- o tempo dos mundos espirituais não é o tempo dos mundos corpóreos;
-- e, em última instância, o **instante criativo é um só**, mas a multiplicidade de planos faz com que ele se desdobre em experiências temporais diversas.
-
----
-
-## 4.7. Ecos com problemas da física contemporânea
-
-Sem confundir planos, é possível notar ecos formais entre a visão akbariana do tempo e algumas questões da física moderna:
-
-- a ideia de **instantes atômicos** lembra a discussão sobre a discretização do tempo e da energia;
-- a **não-localidade** quântica encontra um paralelo distante na visão de que a totalidade do cosmos é criada a cada instante como um **todo indivisível**;
-- as dificuldades em conciliar Relatividade e Mecânica Quântica sugerem que talvez nossas categorias habituais de espaço e tempo **não sejam últimas**.
-
-Para Ibn ʿArabī, isso não é surpresa: espaço e tempo, tal como os conhecemos, pertencem ao **modo particular** pelo qual o cosmos se manifesta aos seres humanos. Eles são reais enquanto modos de aparecimento, mas **não constituem a realidade última** do Ser.
-
----
-
-## 4.8. Implicações espirituais
-
-A doutrina do tempo em Ibn ʿArabī não é um jogo teórico. Ela tem implicações diretas para a vida espiritual:
-
-- se o universo é recriado a cada instante, **cada momento é uma nova oportunidade** de retorno a Deus;
-- o crente é chamado a viver com **consciência da presença (ḥuḍūr)**, reconhecendo que nada permanece exceto o Real;
-- a ansiedade excessiva em relação ao passado e ao futuro perde seu fundamento: o que há é **o agora como lugar da teofania**.
-
-Viver o tempo nessa perspectiva é aprender a ver em **cada instante** um dom, uma convocação, um espelho da Misericórdia.
-
----
-
-### Quer conversar mais sobre este tema?
-
-Se desejar aprofundar este assunto, você pode falar diretamente pelo WhatsApp:
-
-- [Falar sobre **O Tempo em Ibn ʿArabī e a Recriação Contínua do Cosmos**](http://wa.me/5585985205490/?text=Gostaria%20de%20saber%20mais%20sobre%20o%20tema:%20O%20Tempo%20em%20Ibn%20Arabi%20e%20a%20Recriacao%20Continua%20do%20Cosmos)
-
----
-
-### Próximo artigo da série
-
-O próximo texto é o **Artigo 5 – Unicidade e Multiplicidade: A Ontologia Akbariana da Existência**, no qual veremos como a visão do tempo e da cosmologia em Ibn ʿArabī se apoia em uma ontologia da unidade do Ser e da multiplicidade das manifestações:
-
-[/unicidade-e-multiplicidade-na-ontologia-akbariana/](/unicidade-e-multiplicidade-na-ontologia-akbariana/)
-
-### Referências bibliográficas
-
-- **Ibn ʿArabī – Time and Cosmology** – Mohamed Haj Yousef. [Disponível na Amazon](https://www.amazon.com/Ibn-Arab%C3%AE-Cosmology-Culture-Civilization/dp/0415664012).
-- **Time and Eternity: Exploring God’s Relationship to Time** – William Lane Craig. [Disponível na Amazon](https://www.amazon.com/Time-Eternity-Exploring-Gods-Relationship/dp/1581342411).
-- **Mystical Astrology According to Ibn ʿArabi** – Titus Burckhardt. [Disponível na Amazon](https://www.amazon.com/Mystical-Astrology-According-Arabi-Burckhardt/dp/1887752439).
-- **Introduction to Astronomy and Cosmology** – Ian Morison. [Disponível na Amazon](https://www.amazon.com/Introduction-Astronomy-Cosmology-Manchester-Physics/dp/0470033339).
+Esta exposição não constitui cotejo integral das edições árabes. Prossiga para [Unicidade e multiplicidade](/unicidade-e-multiplicidade-na-ontologia-akbariana/) para compreender a base ontológica da dependência.

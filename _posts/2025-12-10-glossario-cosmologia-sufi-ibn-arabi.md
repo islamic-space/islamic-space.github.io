@@ -4,7 +4,7 @@ image: posts/glossario-cosmologia-sufi.jpg
 title: "Glossário de Termos da Cosmologia Sufi segundo Ibn ʿArabī"
 date: 2025-12-10 10:00:00 -0300
 seo_title: "Glossário de Cosmologia Sufi de Ibn ʿArabī"
-description: "Glossário didático dos principais termos árabes e conceitos técnicos usados na série sobre a cosmologia sufi de Ibn ʿArabī, com etimologia básica e explicação do sentido espiritual."
+description: "Glossário comentado de ontologia, imaginação e tempo em Ibn ʿArabī, com distinções de tradução, contexto e alertas contra equivalências enganosas."
 keywords:
   - "cosmologia sufi"
   - "Ibn Arabi"
@@ -21,187 +21,196 @@ tags:
   - Cosmologia Sufi
   - Ibn Arabi
   - Glossario
-summary: "Glossário comentado dos termos árabes e conceitos técnicos utilizados na série sobre a cosmologia sufi de Ibn ʿArabī, explicando a origem, o radical e o significado de cada expressão."
+summary: "Vocabulário comentado da coleção: tradução, função conceitual e limites de uso dos principais termos."
 lang: pt-BR
 ---
 
-### Sobre este glossário
+# Um vocabulário para ler, não um substituto dos textos
 
-Este glossário foi preparado como apoio à série de artigos **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, publicada no Islamic Space. A intenção é oferecer **explicações claras e acessíveis** dos principais termos árabes e conceitos técnicos usados na série, indicando:
+Este glossário acompanha o [guia da coleção](/guia-da-serie-cosmologia-sufi-ibn-arabi/). As definições são portas de entrada: o contexto pode alterar a ênfase de um termo. “Ser”, “existência”, “realidade” e “essência”, por exemplo, não têm correspondências automáticas entre português e árabe.
 
-- a **origem da palavra** (quando relevante);
-- o **radical árabe** (as três consoantes básicas, quando aplicável);
-- o **sentido teológico ou metafísico** que o termo assume em Ibn ʿArabī.
+A transliteração usa ʿ para a consoante ʿayn, ʾ para hamza e sinais como ā e ī para vogais longas. Variações editoriais não indicam necessariamente palavras diferentes. Evitamos deduzir doutrinas apenas de raízes linguísticas: conhecer uma etimologia não basta para conhecer o uso filosófico de uma palavra.
 
-Os significados aqui apresentados são **introduções didáticas**, não estudos filológicos exaustivos. Servem para orientar a leitura e abrir portas para um estudo mais profundo.
+## 1. Métodos e campos de investigação
 
----
+### Cosmologia e metafísica
 
-## Termos gerais de cosmologia
+**Cosmologia** investiga origem, estrutura e transformação do cosmos. Na ciência, envolve modelos matemáticos e confronto com observações. Em textos religiosos e filosóficos, pode integrar questões de princípio, finalidade e lugar humano.
 
-### Cosmologia
+**Metafísica** investiga existência, dependência, unidade e outras questões fundamentais. Não significa simplesmente “tudo o que a ciência ainda não explicou”. A pergunta pela dependência ontológica não se reduz à procura de um episódio físico desconhecido.
 
-- **Origem:** do grego *kósmos* (ordem, mundo organizado) + *lógos* (discurso, estudo).
-- **Sentido:** estudo da **origem, estrutura e destino do universo**.
-- **Na série:** designa tanto a cosmologia **científica moderna** (baseada em física, observação e matemática) quanto a cosmologia **sufi** (baseada na metafísica e na experiência espiritual).
+### Taṣawwuf e “sufismo”
 
-### Cosmologia Sufi
+Designam um campo plural de tradições de disciplina e realização espiritual islâmica. A associação histórica de “sufi” com *ṣūf*, lã, é usual; aproximações com pureza e com os companheiros da *ṣuffa* pertencem a tradições explicativas que não devem ser apresentadas como etimologias igualmente demonstradas.
 
-- **Composição:** "cosmologia" + "sufi".
-- **Sufi:** termo associado aos **místicos do Islã**, ligado à palavra árabe *ṣūf* (lã), *ṣafā’* (pureza) ou *ṣuffa* (pórtico da mesquita onde se reuniam os primeiros devotos).
-- **Sentido:** leitura do cosmos a partir da **experiência espiritual** e da **metafísica islâmica**, especialmente nas obras de mestres como Ibn ʿArabī.
+Também não existe uma cosmologia idêntica compartilhada por todos os autores sufi. Esta coleção se concentra em Ibn ʿArabī e em aspectos de sua recepção.
 
-### Metafísica
+### Taḥqīq e maʿrifa
 
-- **Origem:** do grego *tà metà tà physiká* ("depois da física"), título dado aos livros de Aristóteles que tratavam do ser, da causa primeira etc.
-- **Sentido:** estudo das **realidades últimas** que estão para além do mundo físico imediato.
-- **Na série:** indica a camada de reflexão onde Ibn ʿArabī situa sua cosmologia: não como física alternativa, mas como **compreensão do ser**.
+**Taḥqīq** envolve verificação, realização e reconhecimento do direito de cada realidade. Relaciona conhecimento e resposta adequada, em vez de limitar o saber ao acúmulo de proposições.
 
----
+**Maʿrifa** pode ser traduzida por conhecimento ou reconhecimento. Não deve ser usada como licença para tornar qualquer convicção interior imune a exame. A questão de como se conhece continua central.
 
-## Nomes divinos e conceitos centrais
+### Kashf
 
-### al-Ḥaqq (الحق)
+Desvelamento. Nomeia, no vocabulário espiritual, um modo de conhecimento apresentado como abertura ou remoção de véu. O relato de um *kashf* e a avaliação de sua interpretação não são a mesma coisa. Intensidade subjetiva não fornece, sozinha, critério público de verdade.
 
-- **Radical árabe:** ح–ق–ق (*ḥ–q–q*), ligado à ideia de **verdade**, **realidade firme**, **algo que se realiza plenamente**.
-- **Tradução usual:** "O Real", "A Verdade".
-- **Sentido em Ibn ʿArabī:** um dos **Nomes divinos** que designa Deus enquanto **Realidade absoluta**, em contraste com as criaturas, que possuem apenas uma existência **relativa e emprestada**.
+## 2. O Real, os Nomes e a manifestação
 
-### al-Wujūd (الوجود)
+### Al-Ḥaqq — الحق
 
-- **Radical árabe:** و–ج–د (*w–j–d*), que traz a ideia de **encontrar**, **ser achado**, **existir**.
-- **Tradução:** "Existência", "Ser".
-- **Na expressão *wahdat al-wujūd*:** indica a **existência enquanto tal**, que em sentido pleno pertence somente a Deus; as criaturas participam desse Ser de modo derivado.
+O Real, a Verdade; Nome divino. Em Ibn ʿArabī, permite pensar o fundamento não limitado da existência. As criaturas são determinadas e dependentes; essa assimetria impede tratar Deus como o maior objeto dentro de uma coleção.
 
-### wahdat al-wujūd (وحدة الوجود)
+“Realidade dependente” não significa inexistência absoluta. Um ser pode ser efetivo sem ser autossubsistente.
 
-- **Composição:** *waḥda* (unidade) + *al-wujūd* (o Ser, a existência).
-- **Significado literal:** "unidade do Ser".
-- **Sentido em Ibn ʿArabī:** doutrina segundo a qual **só Deus possui existência verdadeira**. O mundo e as criaturas são **modos de manifestação** desse Ser único; não são ilusões, mas **formas contingentes** em que o Real se mostra.
+### Wujūd — الوجود
 
----
+Traduzido por existência ou ser. Sua ligação lexical com encontrar e ser encontrado participa das reflexões sobre presença e conhecimento. Contudo, não se deve concluir que existir seja simplesmente ser pensado por uma pessoa.
 
-## Conceitos ligados ao tempo e à criação
+Ao ler uma tradução, pergunte se o termo está sendo empregado para a existência não delimitada ou para a existência atribuída de modo determinado às criaturas.
 
-### az-Zamān (الزمان) – Tempo
+### Waḥdat al-wujūd — وحدة الوجود
 
-- **Radical árabe:** ز–م–ن (*z–m–n*), associado a **duração**, **período**, **tempo**.
-- **Sentido geral:** medida da **mudança** e da **sequência de eventos**.
-- **Em Ibn ʿArabī:** o tempo não é uma "coisa" que exista por si; é uma **construção relacional da percepção**, necessária para organizar o fluxo das manifestações. Por isso ele fala em **tempo natural** (ligado aos ciclos astronômicos) e **tempo para-natural** (ligado à alma e à imaginação).
+Unidade da existência ou do ser. Rótulo de recepção amplamente associado à tradição akbariana. Chittick ressalta que Ibn ʿArabī não empregou essa expressão como nome de sua doutrina.
 
-### al-Zamān al-Fard (الزمان الفرد) – O Instante Singular
+Pode orientar o estudo da dependência da multiplicidade, mas não deve ser abreviada para “cada coisa é Deus”. As interpretações históricas e as controvérsias em torno da expressão precisam permanecer visíveis.
 
-- **Composição:** *al-zamān* (o tempo) + *al-fard* (singular, indivisível).
-- **Sentido:** o **instante atômico de tempo**, indivisível, no qual todo o cosmos é criado e aniquilado.
-- **Em Ibn ʿArabī:** o tempo verdadeiro não é um fluxo contínuo, mas uma **sucessão de instantes** completos de criação. A sensação de continuidade nasce do modo como a alma recompõe essa sucessão.
+### Al-asmāʾ al-ilāhiyya — Nomes divinos
 
-### Tajdīd al-khalq (تجديد الخلق) – Renovação da Criação
+Nomes pelos quais se reconhecem relações e qualidades como vida, conhecimento e misericórdia. Não são entidades independentes nem partes que compõem Deus.
 
-- **Radical árabe:** ج–د–د (*j–d–d*), ligado a **renovar**, **tornar novo**.
-- **Composição:** *tajdīd* (renovação) + *al-khalq* (a criação).
-- **Tradução:** "recriação" ou "renovação da criação".
-- **Sentido em Ibn ʿArabī:** doutrina segundo a qual **Deus recria o universo inteiro a cada instante**. Nada permanece idêntico; o que chamamos de permanência é apenas a **renovação constante** de formas semelhantes.
+Uma criatura não possui exclusividade sobre um Nome, e uma correspondência particular não permite reduzir toda sua realidade a uma única função. A linguagem dos Nomes é relacional, não uma classificação mecânica de pessoas.
 
-### Ayyām Allāh (أيام الله) – Os Dias de Deus
+### Tajallī — تجلي
 
-- **Radical de *yawm* (dia):** ي–و–م (*y–w–m*).
-- **Expressão corânica:** "os Dias de Deus" indicam **épocas ou momentos marcantes da ação divina**.
-- **Em Ibn ʿArabī:** servem de base para uma teoria complexa dos **dias circulados, retirados e entrelaçados**, que explicam como o tempo perceptível emerge da ação criadora.
+Autodesvelamento, manifestação; também traduzido por teofania. Indica tornar-se patente sem que o Real seja esgotado pela forma em que é reconhecido.
 
-### A Criação em Seis Dias e o "Sábado Eterno"
+A ideia de não repetição no *tajallī* qualifica a singularidade das manifestações. Não significa que nenhuma regularidade possa ser reconhecida no mundo.
 
-- **Base corânica:** vários versículos mencionam que Deus criou os céus e a terra em **seis dias**.
-- **Leitura de Ibn ʿArabī:** esses "dias" são **etapas ontológicas**, não dias cronológicos comuns. O **Sábado Eterno** é o "dia" em que a criação aparece para nós como continuidade temporal.
+### Tanzīh e tashbīh
 
----
+**Tanzīh**: incomparabilidade, negação de que o Real seja circunscrito por atributos de criaturas. **Tashbīh**: semelhança ou reconhecimento de proximidade na linguagem e nos sinais.
 
-## Estrutura do cosmos em Ibn ʿArabī
+O estudo akbariano exige manter a tensão entre os polos. Somente separar pode tornar o mundo sem sinais; somente identificar pode aprisionar o Real em uma forma. A fórmula “Ele/não Ele” procura preservar a diferença de aspectos.
 
-### al-ʿAmā’ (العماء) – A Nuvem
+## 3. Possibilidade e determinação
 
-- **Radical árabe:** ع–م–ى (*ʿ–m–y*), relacionado a **neblina**, **opacidade**, **indistinção**.
-- **Tradução aproximada:** "Nuvem", "Neblina".
-- **Sentido em Ibn ʿArabī:** estado **pré-cósmico** de indeterminação absoluta, antes de qualquer forma distinta. É o "véu" mais próximo do Ser, onde todas as possibilidades estão presentes, mas ainda **não diferenciadas**.
+### Wājib, mumkin e mustaḥīl
 
-### al-ʿAql al-Awwal (العقل الأول) – Intelecto Primeiro
+**Wājib**: necessário. O necessário por si não depende de outro para existir. **Mumkin**: possível, aquilo cuja natureza não exige por si a existência nem a inexistência. **Mustaḥīl**: impossível; não se torna possibilidade realizável apenas porque uma expressão verbal pode ser formulada.
 
-- **Radical de *ʿaql*:** ع–ق–ل (*ʿ–q–l*), ligado a **inteligência**, **ligar**, **amarrar o sentido das coisas**.
-- **Tradução:** "Intelecto Primeiro" ou "Intelecto Universal".
-- **Função:** primeira determinação real que emerge da Nuvem, contendo em si as **ideias e formas** de tudo o que pode existir. É como um **"programa" do cosmos**.
+A raiz de *mustaḥīl* é **ḥ-w-l**, não s-ḥ-l. A informação corrige uma confusão da versão anterior, mas não deve substituir a análise do conceito. Uma impossibilidade lógica não é simplesmente uma dificuldade técnica ainda não superada.
 
-### an-Nafs al-Kulliyya (النفس الكلية) – Alma Universal
+### Aʿyān thābita — الأعيان الثابتة
 
-- **Radical de *nafs*:** ن–ف–س (*n–f–s*), que pode significar **alma**, **self**, **respiração**.
-- **Tradução:** "Alma Universal".
-- **Função:** receber do Intelecto Primeiro as formas e **imprimi-las na existência**. É associada à **Tábua Guardada** (al-Lawḥ al-Maḥfūẓ).
+Entidades fixas ou imutáveis: determinações das coisas enquanto conhecidas por Deus. Não são partículas pré-cósmicas nem substâncias eternas independentes.
 
-### al-Jism al-Kullī (الجسم الكلي) – Corpo Universal
+É preciso cautela com “atualização”: as entidades fixas não saem literalmente do conhecimento para adquirir existência própria. O termo procura pensar a determinação do manifestado sem multiplicar fundamentos autossubsistentes. Também não equivale a probabilidades quânticas ou universos paralelos.
 
-- **Radical de *jism*:** ج–س–م (*j–s–m*), ligado a **corpo**, **volume**, **corporeidade**.
-- **Tradução:** "Corpo Universal".
-- **Função:** primeira **corporeidade metafísica**, matriz de toda matéria. A partir dele emergem espaço, dimensão e movimento.
+### Istiʿdād
 
-### al-ʿArsh (العرش) – Trono
+Preparação, aptidão ou receptividade. Ajuda a pensar por que uma manifestação é recebida de maneira determinada. Não é uma medida de superioridade pessoal nem justificativa automática de desigualdades sociais.
 
-- **Radical árabe:** ع–ر–ش (*ʿ–r–sh*), relacionado a **trono**, **estrutura elevada**.
-- **Na tradição islâmica:** o Trono é o mais elevado dos "céus" criados.
-- **Em Ibn ʿArabī:** símbolo da **totalidade do cosmos manifestado** sob a Misericórdia divina.
+O estudo da receptividade deve distinguir descrição ontológica, condição histórica e avaliação moral. Essas perguntas não se resolvem umas pelas outras.
 
-### al-Kursī (الكرسي) – Pedestal
+## 4. Esquemas cosmológicos
 
-- **Radical árabe:** ك–ر–س (*k–r–s*), ligado a **base**, **assento**.
-- **Tradução:** "Pedestal".
-- **Função:** domínio das **leis e da estabilidade da criação**, situado "dentro" do Trono. É o nível em que as ordens cósmicas se estruturam.
+### Nafas al-Raḥmān — Sopro do Todo-Misericordioso
 
-### ʿĀlam al-Mithāl (عالم المثال) – Mundo Imaginal
+Imagem da articulação da existência por analogia com palavras no sopro. Chittick a relaciona à expansão da existência e à misericórdia. Não atribui respiração fisiológica a Deus.
 
-- **Radical de *mithāl*:** م–ث–ل (*m–th–l*), ligado a **semelhança**, **imagem**, **exemplo**.
-- **Tradução:** "mundo das imagens", "mundo imaginal".
-- **Cuidado:** não é "imaginário" (irreal), mas **intermediário** entre espírito e matéria.
-- **Função em Ibn ʿArabī:** domínio onde as realidades espirituais assumem **formas sutis**, acessíveis em visão, sonho verdadeiro e experiência interior.
+É uma chave para compreender unidade e diferenciação: formas são articuladas sem esgotar a fonte. Não é um campo físico mensurável.
 
----
+### Al-ʿamāʾ — العماء
 
-## Termos ligados ao ser humano e à ontologia
+A Nuvem. Imagem interpretada por Ibn ʿArabī em seu discurso sobre manifestação e receptividade. Sua relação com o Sopro deve ser estudada no contexto de cada passagem.
 
-### al-Insān al-Kāmil (الإنسان الكامل) – Homem Perfeito
+“Pré-cósmico” não precisa significar uma etapa cronológica anterior no mesmo tempo físico. A Nuvem não é vácuo quântico, nébula astronômica ou singularidade do Big Bang.
 
-- **Radical de *insān*:** أ–ن–س (*ʾ–n–s*), ligado a **ser humano**, **companheirismo**.
-- **Radical de *kāmil*:** ك–م–ل (*k–m–l*), ligado a **plenitude**, **perfeição**.
-- **Tradução:** "Homem Perfeito".
-- **Sentido:** figura que **resume o cosmos inteiro** e manifesta de modo mais completo os Nomes divinos. Em Ibn ʿArabī, o ser humano é microcosmo e espelho do Real.
+### Al-ʿaql al-awwal e al-qalam
 
-### Aʿyān Thābita (الأعيان الثابتة) – Entidades Fixas
+Intelecto Primeiro e Pena. A correspondência reúne linguagem filosófica e imagem da inscrição. O Intelecto é criado, não a própria onisciência divina nem um programa computacional no sentido atual.
 
-- **Radical de *ʿayn*:** ع–ي–ن (*ʿ–y–n*), que pode significar **olho**, **fonte**, **essência determinada**.
-- **Radical de *thābit*:** ث–ب–ت (*th–b–t*), ligado a **estabilidade**, **fixação**.
-- **Tradução:** "entidades fixas", "essências latentes".
-- **Sentido em Ibn ʿArabī:** as **possibilidades eternas** na ciência divina, antes de se manifestarem no tempo. O mundo criado é a **atualização** temporária dessas essências possíveis.
+### Al-nafs al-kulliyya e al-lawḥ al-maḥfūẓ
 
-### al-Wājib, al-Mumkin, al-Mustaḥīl
+Alma Universal e Tábua Guardada. A relação com a Pena destaca recepção e determinação. *Nafs* e *nafas* não devem ser confundidos: alma e sopro se relacionam lexicalmente, mas não são palavras idênticas.
 
-- **al-Wājib (الواجب)** – "o Necessário":
-  - radical و–ج–ب (*w–j–b*), ligado a **ser obrigatório**, **ser inevitável**;
-  - indica Deus, o Ser cuja existência é **necessária por Si**.
+### Al-jism al-kullī
 
-- **al-Mumkin (الممكن)** – "o Possível":
-  - radical م–ك–ن (*m–k–n*), ligado a **possibilidade**, **capacidade**;
-  - domínio das criaturas, que **podem existir ou não**, dependendo do Real.
+Corpo Universal. Tematiza a corporeidade em um esquema cosmológico. Uma lista didática que passa de Intelecto a Alma e Corpo não inclui todos os princípios discutidos em exposições mais detalhadas, como natureza, matéria e forma.
 
-- **al-Mustaḥīl (المستحيل)** – "o Impossível":
-  - radical س–ح–ل ou ص–ح–ل (há variações), aqui no sentido de **aquilo que não pode ser**;
-  - aquilo que **contradiz a própria lógica** da manifestação (por exemplo, dois "seres necessários" absolutamente independentes).
+### Al-ʿarsh e al-kursī
 
----
+Trono e Pedestal, com tradução variável de *kursī*. São imagens corânicas, relacionadas, entre outras passagens, a 20:5 e 2:255. Seus usos teológicos e cosmológicos não se reduzem a uma posição física de Deus no espaço.
 
-### Como usar este glossário
+Definir o Pedestal apenas como “leis da natureza” seria uma analogia editorial, não tradução literal. Tampouco é adequado fazer do Trono um sinônimo indiferenciado de toda existência, incluindo o Real.
 
-Ao longo da série, sempre que um desses termos aparecer, você pode retornar a este glossário para:
+## 5. Imaginação e ser humano
 
-- relembrar o **sentido básico** do conceito;
-- situar o termo em relação ao **radical árabe** e à tradição islâmica;
-- perceber como Ibn ʿArabī **reinterpreta** expressões corânicas e doutrinas clássicas à luz de sua metafísica do tempo e da criação.
+### Khayāl — خيال
 
-Se desejar aprofundar qualquer um desses tópicos em estudo individual ou em grupo, você pode entrar em contato diretamente pelo WhatsApp:
+Imaginação, imagem ou domínio imaginal, conforme o contexto. Pode designar uma faculdade ligada ao sujeito e uma estrutura mais ampla de manifestação. Não significa sempre fantasia arbitrária.
 
-- [Quero aprofundar o glossário da cosmologia sufi de Ibn ʿArabī](http://wa.me/5585985205490/?text=Gostaria%20de%20estudar%20com%20mais%20profundidade%20o%20glossario%20da%20cosmologia%20sufi%20de%20Ibn%20Arabi)
+A palavra portuguesa “imaginal”, difundida nos estudos de Corbin, procura evitar a identificação automática entre imagem e irrealidade. Sua utilidade não dispensa distinguir os usos originais.
+
+### Barzakh — برزخ
+
+Istmo, intervalo ou limite intermediário. Em Ibn ʿArabī, sua função de unir e distinguir é central: a imagem no espelho não é simplesmente o objeto, mas tampouco é sem relação com ele.
+
+O termo não possui a mesma função em todos os autores islâmicos. Em comparações com Suhrawardī, por exemplo, é indispensável examinar o contexto em vez de presumir equivalência.
+
+### ʿĀlam al-mithāl
+
+Mundo das imagens, convencionalmente mundo imaginal. Designação útil para discutir formas não reduzidas à corporeidade sensível. Não comprova que qualquer sonho seja acesso verídico a esse domínio.
+
+### Ruʾyā e taʿbīr
+
+**Ruʾyā**: sonho ou visão, conforme o contexto. **Taʿbīr**: interpretação de sonhos. O percurso de José, na sura 12, oferece um horizonte para compreender a diferença entre forma sonhada e significado interpretado.
+
+Não existe, por isso, autorização para converter toda imagem em previsão ou toda interpretação em obrigação coletiva.
+
+### Al-insān al-kāmil — الإنسان الكامل
+
+Ser humano perfeito ou completo. Nomeia realização de uma receptividade abrangente, não um estatuto automaticamente alcançado por todos. A referência profética é central.
+
+Perfeição não significa tornar-se uma divindade independente. A condição de servo, *ʿabd*, impede interpretar a completude como autossuficiência ou culto à personalidade.
+
+## 6. Tempo e criação
+
+### Zamān e yawm
+
+**Zamān**: tempo. Sua não autossubsistência não elimina a realidade das relações de sucessão. **Yawm**, plural *ayyām*: dia, ciclo ou período conforme o contexto.
+
+Não se deve transformar todo “dia” numa duração de 24 horas, nem chamar todo uso de “dia” de metáfora sem reconstruir o argumento. A divisão natural/para-natural, destacada por Yousef, requer contexto e não equivale simplesmente a relógio versus sensação individual.
+
+### Instante singular — al-zamān al-fard
+
+Expressão empregada nas exposições sobre a singularidade do instante criativo. Não fornece uma unidade experimental de tempo. Sua comparação com um quantum ou com o tempo de Planck não é uma equivalência estabelecida.
+
+### Tajdīd al-khalq — تجديد الخلق
+
+Renovação da criação: dependência sempre atual e novidade das manifestações. A linguagem de criação e extinção não exige postular um intervalo físico mensurável de nada entre dois instantes.
+
+Não elimina continuidade biográfica, efeitos do passado ou responsabilidade. Uma metafísica da renovação não autoriza esquecer dívidas ou desconsiderar danos.
+
+### Dias circulados, retirados e entrelaçados
+
+Categorias discutidas na leitura de Yousef da temporalidade akbariana. Relacionam ciclos observados, dia e noite, regências e sua articulação. Não são meros nomes para “ciclo”, “evento isolado” e “eventos simultâneos”.
+
+A exposição dos dias retirados remete à leitura de 36:37; não se oferecem aqui formas árabes reconstruídas sem cotejo. Para o argumento, consulte [tempo e recriação](/tempo-e-recriacao-continua-em-ibn-arabi/).
+
+### Sábado Eterno
+
+Na reconstrução da semana cósmica de Yousef, designa o âmbito de manifestação relacionado aos seis dias de preparação. Não é outro nome para a Essência divina nem repouso por fadiga. Alcorão 50:38 nega cansaço na criação.
+
+### Modelo da Mônada Única
+
+Nome de uma proposta contemporânea de Mohamed Haj Yousef. Deve ser identificado como tal. Não é uma teoria física confirmada por ser inspirada em Ibn ʿArabī, nem uma solução demonstrada de EPR ou da gravitação quântica.
+
+## Referências e modo de uso
+
+- CHITTICK, William C. [Ibn ‘Arabī](https://plato.stanford.edu/entries/ibn-arabi/), seções 2–6. Principal apoio acadêmico para as distinções conceituais.
+- YOUSEF, Mohamed Haj. [The Taken-out Days](https://www.singlemonad.com/articles/the_taken_out_days.php). Fonte interpretativa para a discussão dos dias.
+- CHITTICK, William C. *The Sufi Path of Knowledge* (1989) e *The Self-Disclosure of God* (1998). Aprofundamento, não cotejo integral realizado aqui.
+
+Ao voltar a um termo, leia também seu oposto ou seu colaborador: incomparabilidade e semelhança; Pena e Tábua; unidade e determinação. Esse procedimento preserva relações que definições isoladas tendem a apagar. Retorne ao [texto integral](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo/) para acompanhar o argumento contínuo.
