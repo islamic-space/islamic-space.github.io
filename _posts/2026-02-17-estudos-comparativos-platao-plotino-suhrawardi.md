@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/dialogo-filosofos.jpg
+image_alt: "Estudiosos num terraço com vista para a cidade"
 title: "Ibn ʿArabī em Diálogo com Platão, Plotino e Suhrawardī"
 date: 2026-02-17 10:00:00 -0300
 seo_title: "Estudos Comparativos: Ibn ʿArabī, Platão, Plotino e Suhrawardī"
@@ -50,6 +51,8 @@ Há uma semelhança formal com a articulação entre princípio, Intelecto e Alm
 Também seria insuficiente opor “Plotino = emanação” a “Ibn ʿArabī = um começo temporal a partir do nada”. A dependência ontológica não é idêntica a uma data inicial. A linguagem akbariana da manifestação torna mais complexa essa oposição. É preciso perguntar como cada autor concebe causalidade, necessidade, liberdade e relação entre princípio e efeitos, sem resolver antecipadamente o problema com um rótulo.
 
 ## 3. Suhrawardī: graus de luz e conhecimento por presença
+
+{% include post-illustration.html file="dialogo-filosofos-detalhe.jpg" alt="Lamparinas com diferentes intensidades de luz em nichos" %}
 
 Suhrawardī (morto em 1191) desenvolve a *ḥikmat al-ishrāq*, a filosofia da iluminação. A **Luz das Luzes** é o princípio de hierarquias de luzes imateriais. Nesse contexto, luz não significa apenas radiação eletromagnética: nomeia manifestação, intensidade de presença e inteligibilidade.
 

@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/cosmologia-astral.jpg
+image_alt: "Roda celeste dourada sobre um céu azul"
 title: "Cosmologia Astral Tradicional e o Zodíaco Metafísico"
 date: 2026-02-10 10:00:00 -0300
 seo_title: "Cosmologia Astral Tradicional e o Zodíaco Metafísico em Perspectiva Sufi"
@@ -37,6 +38,8 @@ Signos iguais e constelações não são a mesma divisão. Uma constelação nã
 Tampouco o círculo é uma prova de uma doutrina. Pode funcionar como imagem de totalidade e recorrência, mas o significado depende do contexto. Chamá-lo de “mandala” sem explicação importaria uma categoria de outra tradição e poderia encobrir a linguagem própria das fontes islâmicas.
 
 ## 2. As doze divisões e a lógica das combinações
+
+{% include post-illustration.html file="cosmologia-astral-detalhe.jpg" alt="Roda zodiacal com símbolos dourados em fundo azul" %}
 
 Na classificação zodiacal tradicional, as doze posições articulam quatro qualidades elementares e três modalidades. A tabela registra esse vocabulário histórico; **não descreve substâncias químicas, tipos psicológicos comprovados ou virtudes atribuídas por Ibn ʿArabī a cada pessoa**.
 

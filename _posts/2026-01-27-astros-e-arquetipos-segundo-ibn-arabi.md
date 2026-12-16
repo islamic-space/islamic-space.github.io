@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/astros-arquetipos.jpg
+image_alt: "Livro aberto sob os planetas vistos por um arco"
 title: "Astros e Arquétipos segundo Ibn ʿArabī"
 date: 2026-01-27 10:00:00 -0300
 seo_title: "A Relação entre Astros e Arquétipos segundo Ibn ʿArabī"
@@ -49,6 +50,8 @@ Em outras palavras:
 Essa segunda leitura se apoia no que discutimos no artigo sobre o mundo imaginal: há um nível em que a forma é portadora de significado. O céu, nesse sentido, é um grande campo de formas significantes.
 
 ## 3. Planetas clássicos: arquétipos funcionais (não fatalismo)
+
+{% include post-illustration.html file="astros-arquetipos-detalhe.jpg" alt="Representação simbólica dos planetas em órbitas concêntricas" %}
 
 Quando o leitor encontra correspondências planetárias em autores sufi, deve entendê-las como **arquétipos funcionais**: modos típicos pelos quais certas qualidades se organizam e se tornam reconhecíveis.
 

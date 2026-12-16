@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/fisica-tempo-sabado-eterno.jpg
+image_alt: "Sol no horizonte entre dois arcos luminosos"
 title: "A Física do Tempo e o Sábado Eterno em Ibn ʿArabī"
 date: 2026-01-13 10:00:00 -0300
 seo_title: "A Física do Tempo e o Sábado Eterno em Ibn ʿArabī: Diálogos entre Cosmologia Sufi e Ciência"
@@ -63,6 +64,8 @@ Isso não significa que o tempo físico seja falso; significa que ele é uma **c
 - o tempo como modo de teofania e de determinação dos “dias divinos” (camada metafísica).
 
 ## 3. “Dias divinos” e a ideia de Sábado Eterno
+
+{% include post-illustration.html file="fisica-tempo-sabado-eterno-detalhe.jpg" alt="Arcos dourados sobrepostos acima do horizonte" %}
 
 Os “dias” (ayyām) não devem ser lidos como simples unidades cronológicas. Eles indicam **modos** de manifestação: ritmos e qualidades segundo os quais os Nomes Divinos se tornam patentes no cosmos.
 

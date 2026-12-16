@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/fundamentos-cosmologia-cientifica.jpg
+image_alt: "Observatório diante de uma galáxia espiral"
 title: "Fundamentos da Cosmologia Científica Moderna e o Diálogo com Ibn ʿArabī"
 date: 2025-12-16 10:00:00 -0300
 seo_title: "Fundamentos da Cosmologia Científica Moderna em Diálogo com a Cosmologia Sufi de Ibn ʿArabī"
@@ -91,6 +92,8 @@ O vácuo físico não deve ser confundido com o nada metafísico nem identificad
 ---
 
 ## 2.3. O universo em expansão
+
+{% include post-illustration.html file="fundamentos-cosmologia-cientifica-detalhe.jpg" alt="Galáxias espirais espalhadas pelo espaço" %}
 
 A segunda grande revolução veio com a descoberta de que **o universo está se expandindo**.
 

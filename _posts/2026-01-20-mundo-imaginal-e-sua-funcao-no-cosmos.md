@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/mundo-imaginal.jpg
+image_alt: "Portal entre um jardim iluminado e o céu noturno"
 title: "O Mundo Imaginal e sua Função no Cosmos segundo Ibn ʿArabī"
 date: 2026-01-20 10:00:00 -0300
 seo_title: "O Mundo Imaginal e sua Função no Cosmos em Ibn ʿArabī"
@@ -39,6 +40,8 @@ Em Ibn ʿArabī, o **ʿĀlam al-Mithāl** não é um mero “mundo de fantasia�
 O mundo imaginal é, em termos simples, o domínio das **formas sutis**: imagens, figuras, arquiteturas, sons e cenas que possuem consistência ontológica suficiente para serem percebidas, comunicadas e interpretadas, embora não estejam submetidas às mesmas condições da matéria densa.
 
 ## 2. Imaginal não é imaginário
+
+{% include post-illustration.html file="mundo-imaginal-detalhe.jpg" alt="Ponte em arco liga duas margens envoltas em névoa" %}
 
 Uma confusão comum é identificar “imagem” com “subjetividade arbitrária”. Para evitar isso, vale fixar uma distinção operacional:
 
