@@ -1,125 +1,83 @@
-## Islamic Works
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Islamic%20Works&fontSize=36&fontAlignY=35&animation=twinkling)
 
-Me ajude a manter este trabalho e melhorar os plugins, com as doações, poderei dar mais suporte, atenção a um maior número de pessoas, e ainda fazer algum plugin/módulo/componente de exemplo a pedidos.
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+![Language: Portuguese](https://img.shields.io/badge/Language-Portuguese-brightgreen.svg)
+![Status](https://img.shields.io/badge/Status-Ongoing-yellow)
+[![GitHub Issues](https://img.shields.io/github/issues/islamic-space/islamic-space.github.io)](https://github.com/islamic-space/islamic-space.github.io/issues)
 
-<a href="https://www.patreon.com/bePatron?u=12060988" data-patreon-widget-type="become-patron-button">Become a Patron!</a><script async src="https://c6.patreon.com/becomePatronButton.bundle.js"></script>
+# Islamic Works
 
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-<input type="hidden" name="cmd" value="_s-xclick" />
-<input type="hidden" name="hosted_button_id" value="CWUDP66Q95W44" />
-<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
-<img alt="" border="0" src="https://www.paypal.com/en_BR/i/scr/pixel.gif" width="1" height="1" />
-</form>
+## Propósito e escopo
 
-### Deployment
+Repositório do site Islamic Space, com artigos e páginas estáticas construídos com Jekyll e o tema Galada. Não contém os módulos backend, mobile, firmware ou smartcontracts do Islamic Passport.
 
-To run the theme locally, navigate to the theme directory and run `bundle install` to install the dependencies, then run `jekyll serve` or `bundle exec jekyll serve` to start the Jekyll server.
+## Ambiente local
 
-I would recommend checking the [Deployment Methods](https://jekyllrb.com/docs/deployment-methods/) page on Jekyll website.
+Prepare Ruby e Bundler compatíveis com `Gemfile.lock`. Na raiz do repositório:
 
-* * *
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
-### Posts
+Para verificar a geração do site:
 
-To create a new post, you can create a new markdown file inside the \_posts directory by following the [recommended file structure](https://jekyllrb.com/docs/posts/#creating-post-files).
+```bash
+bundle exec jekyll build
+```
 
-      ---
-      layout: post
-      title: Premiere on Broadway
-      date: 2018-08-23 16:04:00 +0300
-      image: 03.jpg
-      tags: [Rest]
-      ---
-          
+As dependências estão em `Gemfile` e `Gemfile.lock`. A saída `_site/` é gerada e ignorada pelo Git. As ferramentas em `tools/fihi-ma-fihi/` possuem dependências próprias.
 
-You can set the tags and the post image.
+## Manutenção e publicação
 
-Add post images to **/assets/images/** directory.
+Consulte a [estratégia de manutenção do site](ESTRATEGIA-DE-MANUTENCAO-REPOSITORIOS.md) para o fluxo de issues, branches, validação, PRs e acompanhamento da publicação.
 
-For tags, try to not add space between two words, for example, `Ruby on Rails`, could be something like (`ruby-on-rails`, `Ruby_on_Rails`, or `Ruby-on-Rails`).
+**Não faça push direto na `main`.** Publique uma branch de trabalho e integre por PR, respeitando as revisões e os checks exigidos. Depois do merge, atualize a `main` local com `git pull --ff-only origin main`.
 
-* * *
+A configuração GitHub Pages consultada em 2026-12-16 usa a raiz da `main`, com publicação do tipo `legacy`. Um merge pode iniciar a publicação; confirme a configuração antes de mudar o fluxo.
 
-### Disqus Comments
+## Artigos e apresentação
 
-Galada Theme comes with Disqus comments enabled.
+Crie artigos em `_posts/` seguindo o padrão de nome e frontmatter dos artigos existentes:
 
-Open `_config.yml` file, and change the `mr-brown` value on line 26 with your [Disqus account shortname](https://help.disqus.com/customer/portal/articles/466208).
+```yaml
+---
+layout: post
+title: Título do artigo
+date: 2026-12-16 12:00:00 +0000
+image: exemplo.jpg
+tags: [estudos]
+---
+```
 
-      Comment Section (Disqus)
-      disqus-identifier: mr-brown \# Add your shortname for Disqus Comment. For example mr-brown
-          
+Revise datas, citações, links e o caminho de cada imagem antes de publicar. Os recursos de imagem ficam em `assets/images/`; siga as convenções dos layouts e artigos próximos. Para tags compostas, mantenha um padrão consistente, como `estudos-islamicos`.
 
-That’s all you need to setup Disqus from the theme side. If you get any issue regarding that comments are unable to load. First, make sure you have [registered your website with Disqus (Step 1)](https://help.disqus.com/customer/portal/articles/466182-publisher-quick-start-guide).
+A apresentação usa `_layouts/`, `_includes/`, `_sass/` e `js/`. A configuração geral fica em `_config.yml`. Mudanças visuais exigem inspeção local das páginas afetadas e da navegação.
 
-And also check [Disqus troubleshooting guide](https://help.disqus.com/customer/portal/articles/472007-i-m-receiving-the-message-%22we-were-unable-to-load-disqus-%22) if you still have issues.
+## Segurança e integrações
 
-* * *
+O site e seus arquivos públicos não são um local seguro para armazenar credenciais. Nunca coloque tokens ou senhas no JavaScript, em exemplos de documentação ou em arquivos publicados. Um `.env` local não protege valores incorporados à saída estática.
 
-### Instagram
+O exemplo antigo de integração Instagram foi removido por conter um token literal. Se esse valor corresponder a uma credencial real, seu responsável deve revogá-la/rotacioná-la: removê-lo do documento não o elimina do histórico. Integrações que necessitem de segredos exigem uma arquitetura apropriada antes de serem habilitadas.
 
-The Instagram feed is working using [Instafeed.js](http://instafeedjs.com/) to show the photos.
+Antes de habilitar comentários, analytics ou outros serviços externos, revise a configuração, o tratamento de dados e a necessidade da integração. Não publique identificadores privados nem conteúdo sensível nos logs.
 
-First, you will need to get your account `userId` and `accessToken` from the following URLs:
+## Apoio ao projeto
 
-*   userId: [smashballoon.com/instagram-feed/find-instagram-user-id](https://smashballoon.com/instagram-feed/find-instagram-user-id/)
-*   accessToken: [instagram.pixelunion.net](http://instagram.pixelunion.net/)
+Me ajude a manter este trabalho e melhorar os plugins. Com as doações, poderei dar mais suporte e atenção a um maior número de pessoas e desenvolver exemplos a pedidos.
 
-Second, open the `js/common.js` file and replace the `userId` and `accessToken` values.
+[Apoie pelo Patreon](https://www.patreon.com/bePatron?u=12060988).
 
-            var instagramFeed = new Instafeed({
-              get: 'user',
-              limit: 6,
-              resolution: 'standard_resolution',
-              userId: '8987997106',
-              accessToken: '8987997106.924f677.8555ecbd52584f41b9b22ec1a16dafb9',
-              template: ''
-            });
-          
+## Créditos e licença
 
-Third, open the `_config.yml` file and replace the `instafeed: false` on `instafeed: true` value.
+Tema Galada, de Artem Sheludko. O README original credita Google Fonts (Nunito), Ionicons, FitVids.js, Instafeed.js, jQuery, Wait For Images e imagens de Unsplash e Pexels. Essa lista é uma atribuição histórica do tema, não uma garantia de integrações ativas.
 
-            \# Instagram Feed
-            instafeed: false \# To enable the instafeed, use the value true. To turn off use the value false.
-          
+Consulte `LICENSE.txt` para os termos de licença do código e do tema. Os badges de documentação não substituem os termos dos componentes e materiais de terceiros.
 
-* * *
+## Changelog
 
-### Google Analytics
+| Data | Descrição |
+|---|---|
+| 2026-12-16 | README alinhado ao site e ao fluxo por PR; removido exemplo com token literal. |
 
-To integrate Google Analytics, open `_config.yml`, and add your Google Analytics identifier.
-
-    \# Google Analytics
-    google-analytics: \# Add your identifier. For example UA-99631805-1
-          
-
-* * *
-
-### Update favicon
-
-You can find the current favicon (favicon.ico) inside the theme root directory, just replace it with your new favicon.
-
-* * *
-
-### Credits
-
-I have used the following scripts, fonts or other files as listed.
-
-*   [Google Fonts](https://fonts.google.com/specimen/Nunito) (Nunito, Sans Serif).
-*   [Ionicons Icons](https://ionicons.com/)
-*   [FitVids.js](http://fitvidsjs.com/)
-*   [Instafeed.js](http://instafeedjs.com/)
-*   [jQuery.com](https://jquery.com/)
-*   [Wait For Images](https://github.com/alexanderdickson/waitForImages)
-*   Preview Images form [unsplash.com](https://unsplash.com/), [pexels.com](https://www.pexels.com/)
-
-* * *
-### License
-
-Mit License
-
-* * *
-
-### Support
-<p>If you want to show your appreciation, buy me one <a href="https://www.buymeacoffee.com/artemsheludko" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a> Either way, your support is a way to thank me ❤️</p>
-<p align="center"><b>Thank you for your support!</b></p>
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=twinkling)
