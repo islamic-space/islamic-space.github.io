@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-a-dor-que-da-a-luz.jpg
+image_alt: "Broto rompe o solo rachado ao nascer do sol"
 title: "A dor que dá à luz: o Jesus interior, a impossível unidade das religiões e a fé que não tira folga"
 date: 2026-12-29 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi discursos 6 a 9: o papel da dor, por que a unidade das religiões é impossível neste mundo e a fé contínua"
@@ -29,6 +30,8 @@ Este artigo integra a série **"Fihi-Ma-Fihi — Os Discursos de Rumi"**, desenv
 ---
 
 # 1. Discurso 6 — A dor de que todos fogem
+
+{% include post-illustration.html file="fihi-ma-fihi-a-dor-que-da-a-luz-detalhe.jpg" alt="Palmeira carregada de tâmaras" %}
 
 Nossa cultura ensina que a dor é coisa ruim. Rumi discorda — e o exemplo que ele dá é o de **Maria (Maryam)**: quando as dores do parto a tomaram, ela se dirigiu à palmeira, e a árvore seca tornou-se frutífera.
 

@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-a-cura-que-doi.jpg
+image_alt: "Ervas, almofariz e ataduras de um curandeiro"
 title: "A cura que dói: o braço que soldou torto, os céticos e os planos interrompidos por Deus"
 date: 2027-02-23 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi discursos 43 e 44: o braço mal soldado, a resposta aos céticos e as histórias de Ibrahim e Omar sobre planos interrompidos"
@@ -36,6 +37,8 @@ Se o braço de alguém quebra e, sem tratamento adequado, solda torto, os múscu
 A doença espiritual é igual: **conforto nem sempre é cura**. Pessoas e estruturas erradas se tornam confortáveis; quando o conhecimento verdadeiro as atinge, dói.
 
 # 2. Khwarizm, a terra das belezas
+
+{% include post-illustration.html file="fihi-ma-fihi-a-cura-que-doi-detalhe.jpg" alt="Cidade de cúpulas turquesa entre jardins" %}
 
 Khwarizm era historicamente chamada "terra das belezas". Rumi compara à **pobreza espiritual (faqr)** — um estado mais alto onde se encontram belezas sem fim: o buscador contempla uma forma mística de beleza profunda, perde-se nela — e de repente surge uma realidade ainda maior, que o faz esquecer o nível anterior. **É uma jornada sem fim, onde não existe estagnação — um upgrade contínuo.**
 

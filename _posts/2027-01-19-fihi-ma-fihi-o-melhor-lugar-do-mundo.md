@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-o-melhor-lugar-do-mundo.jpg
+image_alt: "Oásis entre palmeiras e montanhas áridas"
 title: "O melhor lugar do mundo: a resposta ao gênio, a água salobra do beduíno e a academia do atrito"
 date: 2027-01-19 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi: a resposta ao gênio do poço, o beduíno e a água salobra, a taça gravada e o atrito cotidiano como treino espiritual"
@@ -45,6 +46,8 @@ Um viajante morrendo de sede no deserto chega a uma tenda onde uma mulher lhe se
 É o retrato perfeito da **dissonância cognitiva** e do viés de confirmação: quem está preso num emprego tóxico ou num relacionamento doloroso está bebendo a água salobra da própria vida — e, se alguém lhe aponta o oceano doce, reage como se fosse ameaça.
 
 # 3. O papagaio e a taça gravada
+
+{% include post-illustration.html file="fihi-ma-fihi-o-melhor-lugar-do-mundo-detalhe.jpg" alt="Papagaio verde ao lado de uma taça de prata gravada" %}
 
 Como sair desse engano? Não basta conhecimento decorado: **o papagaio aprende a falar, mas não sabe o que está dizendo**. Rumi compara o conhecimento e as artes às **gravuras na borda de uma taça**: quando a taça quebrar, os desenhos desaparecerão. Quem viu o mundo além das aparências bebeu o vinho da realidade que estava dentro da taça — esse não se preocupa com formas perecíveis.
 

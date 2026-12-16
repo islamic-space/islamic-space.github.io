@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-a-certeza-que-bebe-veneno.jpg
+image_alt: "Taça dourada com líquido escuro"
 title: "A certeza que bebe veneno: a taça de Omar, a coleira das necessidades e o desapego que atrai"
 date: 2027-02-09 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi discursos 33 e 39: a taça de veneno de Omar, a coleira das necessidades e o paradoxo do desapego"
@@ -54,6 +55,8 @@ O exemplo é da vida do Profeta: no início, ele tinha intenso amor pela eloquê
 O mecanismo: ao largar os desejos mundanos e tocar um propósito mais alto, **o medo do fracasso e a pressão do ego desaparecem — ao relaxar a garra, o fluxo natural toma conta**.
 
 ## 3.1. O pé de madeira e as serpentes
+
+{% include post-illustration.html file="fihi-ma-fihi-a-certeza-que-bebe-veneno-detalhe.jpg" alt="Pé de madeira junto a um par de sapatos bordados" %}
 
 Toda imitação existente no mundo nasceu da contemplação de algo real: sem um pé verdadeiro, jamais se pensaria em fazer um de madeira. **Nossos desejos mundanos são esse pé de madeira** — corremos atrás de riqueza, poder e validação porque guardamos uma memória difusa de um preenchimento espiritual real; procuramos a coisa verdadeira e confundimos a imitação com ela.
 

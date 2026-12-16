@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-muitos-caminhos-uma-so-caaba.jpg
+image_alt: "Caminhos convergem para a Caaba em Meca"
 title: "Muitos caminhos, uma só Caaba: o policial e o ladrão, o sermão silencioso e a arte de suportar o ridículo"
 date: 2027-02-02 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi: os muitos caminhos para a Caaba, a interdependência entre bem e mal, o sermão silencioso de Uthman e suportar o ridículo"
@@ -42,6 +43,8 @@ Mas se a fonte é uma e o destino é um, por que tanto caos? Um opressor e um sa
 Rumi não justifica o opressor: explica a **interdependência entre bem e mal**. Desde criança vemos tudo em preto e branco absolutos, mas a alegria é o ponto final da tristeza — uma sem a outra não tem contexto. A exemplo do policial e do ladrão: aparentemente opostos absolutos, mas **a existência e o propósito do policial dependem por inteiro da existência do ladrão** — se os ladrões sumissem do mundo, restaria à polícia nem propósito, nem identidade. No grande desenho do universo, bem e mal dão sentido um ao outro.
 
 ## 2.1. Crenças como pássaros no ar
+
+{% include post-illustration.html file="fihi-ma-fihi-muitos-caminhos-uma-so-caaba-detalhe.jpg" alt="Bando de pássaros sobrevoa a cidade" %}
 
 E as decisões práticas? Enquanto crenças e convicções permanecem no coração, são como **pássaros voando no ar**: não se pode vendê-los, porque não estão em nosso poder. Nenhum juiz pode julgar o que passa no coração — **crenças só se tornam julgáveis quando descem à língua como palavras ou se convertem em ações**.
 

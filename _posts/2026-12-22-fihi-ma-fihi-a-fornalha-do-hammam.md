@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-a-fornalha-do-hammam.jpg
+image_alt: "Fornalha acesa sob as abóbadas de um hammam"
 title: "A fornalha do hammam: adoração nas tarefas do mundo e a obra para a qual fomos enviados"
 date: 2026-12-22 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi discursos 3 a 5: trabalho mundano como adoração, a obra única de cada vida e a casca da semente"
@@ -51,6 +52,8 @@ Mas atenção: Rumi **não** está dizendo que estudar astronomia, direito ou co
 A história ilustrativa é a do **camelo de Majnun**. Majnun viajava montado para encontrar sua amada Laila — mas a camela tinha deixado sua cria na aldeia e virava-se constantemente para trás, rumo ao filhote. A viagem, em vez de avançar, retrocedia. Enquanto **nossa alma e nossos desejos corporais não apontarem na mesma direção**, seguiremos indo para trás.
 
 # 3. Discurso 5 — A casca e a semente
+
+{% include post-illustration.html file="fihi-ma-fihi-a-fornalha-do-hammam-detalhe.jpg" alt="Broto verde emerge da casca de uma semente" %}
 
 Rumi não rejeita a forma exterior: **uma semente não germina na terra sem sua casca**. A forma tem sua importância — só não é tudo.
 

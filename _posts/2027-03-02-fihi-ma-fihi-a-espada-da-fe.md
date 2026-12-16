@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-a-espada-da-fe.jpg
+image_alt: "Raio de luz dourada atravessa nuvens de tempestade"
 title: "A espada da fé aponta primeiro para dentro: Majnun, a carta rasgada e o homem deixado à porta"
 date: 2027-03-02 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi: a Estação de Abraão, a carta de Majnun, o amor além das palavras e a espada da fé que se volta para si"
@@ -34,6 +35,8 @@ Este artigo integra a série **"Fihi-Ma-Fihi — Os Discursos de Rumi"**, desenv
 A **Estação de Abraão (Maqām Ibrāhīm)** não é tratada aqui como local físico, mas como **estado mental**: jogar literalmente no fogo a própria rigidez do *anā* — o ego — e os desejos terrenos. É o ponto onde as palavras e os "eu" acabam.
 
 # 2. A carta que Majnun não precisou escrever
+
+{% include post-illustration.html file="fihi-ma-fihi-a-espada-da-fe-detalhe.jpg" alt="Carta dobrada junto a uma pena e um tinteiro" %}
 
 Majnun, totalmente consumido pelo amor a Laila, sentou-se um dia para lhe escrever uma carta. Ergueu a pena com profunda devoção — e de repente **a pena quebrou e o papel se rasgou**. Naquele instante ele percebeu uma grande realidade: escrever a carta, procurar as palavras do amor, era fundamentalmente inútil — **o nome de Laila já estava sempre em sua língua; sua imagem habitava seus olhos a cada segundo**. Com o amado presente em toda parte, em que papel e com o quê mais se escreveria?
 

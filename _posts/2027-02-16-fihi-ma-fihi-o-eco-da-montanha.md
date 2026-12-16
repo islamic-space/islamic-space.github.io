@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-o-eco-da-montanha.jpg
+image_alt: "Cordilheiras sucessivas ao pôr do sol"
 title: "O eco da montanha: pérolas por maçãs, as taças na água e nem tudo que é redondo é noz"
 date: 2027-02-16 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi discursos 40 a 42: o eco da montanha, as taças flutuando na água e o conhecimento além das letras"
@@ -29,6 +30,8 @@ Este artigo integra a série **"Fihi-Ma-Fihi — Os Discursos de Rumi"**, desenv
 ---
 
 # 1. Pérolas por maçãs
+
+{% include post-illustration.html file="fihi-ma-fihi-o-eco-da-montanha-detalhe.jpg" alt="Colar de pérolas entre maçãs vermelhas" %}
 
 Quem não tem discriminação interior é como a criança a quem se dão pérolas preciosas: **troca-as alegremente por maçãs** — porque não tem ideia do valor intrínseco das pérolas; para ela, a doçura e a forma da maçã são mais reais e atraentes.
 

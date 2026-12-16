@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-o-livro-que-nao-e-poesia.jpg
+image_alt: "Livro iluminado aberto sobre um tapete diante de uma janela"
 title: "Fihi-Ma-Fihi: o livro de Rumi que não é poesia — sábios, reis e a espuma do mundo"
 date: 2026-12-15 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi de Rumi: o livro que não é poesia — discursos 1 e 2 sobre sábios, reis e a espuma do mundo"
@@ -62,6 +63,8 @@ Para ilustrar o desperdício humano, Rumi chama o homem de **"o astrolábio de D
 Traduzindo para hoje: é como pegar um supercomputador de milhões de dólares e usá-lo como peso de papel. **Temos dentro de nós um hardware espiritual imenso — e o gastamos em trivialidades.**
 
 ## 1.4. A espuma e o oceano
+
+{% include post-illustration.html file="fihi-ma-fihi-o-livro-que-nao-e-poesia-detalhe.jpg" alt="Espuma branca na crista das ondas do mar" %}
 
 Rumi chama o mundo de **espuma** e a realidade verdadeira de **oceano**. A tragédia maior é esta: tomamos a espuma pela realidade última. A espuma se forma num segundo e se desfaz no seguinte; o oceano permanece.
 

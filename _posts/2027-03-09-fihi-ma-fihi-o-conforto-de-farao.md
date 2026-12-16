@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-o-conforto-de-farao.jpg
+image_alt: "Palácio egípcio às margens do Nilo"
 title: "O conforto de Faraó era uma forca: por que o mal existe e a gratidão radical como antídoto"
 date: 2027-03-09 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi: o problema do mal, os 400 anos de conforto de Faraó, a dor como despertador e a gratidão radical do vizinho"
@@ -44,6 +45,8 @@ O mecanismo da armadilha: o conforto extremo e contínuo cria uma **ilusão de c
 Isso não romantiza o sofrimento: não é para rezar pedindo doença. **Quando a dor chega, não se quebre tratando-a como castigo — trate-a como ferramenta de diagnóstico.** O despertador toca com barulho irritante, mas seu propósito é acordar você, não punir você.
 
 # 3. A gratidão radical: oito anos de sujeira do vizinho
+
+{% include post-illustration.html file="fihi-ma-fihi-o-conforto-de-farao-detalhe.jpg" alt="Casas vizinhas de terra com uma parede em comum" %}
 
 Uma história que dá arrepios: um muçulmano e um judeu eram vizinhos; o apartamento do judeo ficava exatamente acima. Dos canos do andar superior, **sujeira, urina de criança e água suja pingavam sem parar na casa do muçulmano — durante oito anos**. Ele limpava, tolerava, sorria sempre — e ensinava à família: *"sejam gratos a esses vizinhos."*
 
