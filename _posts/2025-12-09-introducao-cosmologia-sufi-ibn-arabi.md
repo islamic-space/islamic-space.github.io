@@ -24,9 +24,10 @@ tags:
 summary: "Panorama inicial que coloca em diálogo a cosmologia científica moderna e a cosmologia sufi de Ibn ʿArabī, preparando o terreno para os capítulos seguintes da série."
 lang: pt-BR
 ---
+
 ### Esta leitura faz parte de uma série
 
-Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi/). Cada texto da série aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral dos capítulos e dos links para todos os artigos, consulte o **Guia da Série**:
+Este artigo integra a série **"Introdução à Cosmologia Sufi segundo Ibn ʿArabī"**, desenvolvida a partir de um [estudo mais longo publicado no Islamic Space](/introducao-a-cosmologia-sufi-segundo-ibn-arabi-texto-completo/). Cada texto da série aprofunda um aspecto da cosmologia akbariana em diálogo com a cosmologia científica moderna. Para uma visão geral dos capítulos e dos links para todos os artigos, consulte o **Guia da Série**:
 
 [/guia-da-serie-cosmologia-sufi-ibn-arabi/](/guia-da-serie-cosmologia-sufi-ibn-arabi/)
 
@@ -70,9 +71,9 @@ Do ponto de vista histórico, duas grandes revoluções moldaram nosso entendime
    - o percurso da luz ser desviado pela presença de massas;
    - a própria forma global do universo depender de sua densidade de energia.
 2. **A Cosmologia do Big Bang**
-   A partir da observação da **expansão das galáxias** (lei de Hubble) e da detecção da **radiação cósmica de fundo**, consolidou-se a ideia de que o universo visível **teve um início físico** em um estado extremamente denso e quente. Retrocedendo as equações, chegamos a um momento em que o espaço-tempo como o conhecemos emerge.
+   A expansão cosmológica, a radiação cósmica de fundo e as abundâncias de elementos leves sustentam uma fase primordial quente e densa. Esse êxito não equivale a demonstrar um começo absoluto de toda realidade física.
 
-   Nesse quadro, falar de um "antes" do Big Bang já não faz sentido físico, pois o próprio tempo **começa** com o universo.
+   Ao extrapolar modelos clássicos para condições extremas, encontramos limites de validade. A existência ou não de uma fase anterior e o estatuto do tempo nesse regime permanecem questões de pesquisa; não devem ser decididos por uma analogia teológica.
 
 Assim, a cosmologia científica moderna traça um quadro hierárquico do cosmos:
 
@@ -87,13 +88,13 @@ Importa notar que, **por método**, a física não tenta responder ao sentido ú
 
 Para Ibn ʿArabī, o universo não é uma realidade autônoma, fechada em si mesma. Ele é, antes, um **conjunto de manifestações (tajalliyāt)** por meio das quais o **Real (al-Ḥaqq)** se torna visível em graus e modos variados. Em vez de começar pelo espaço físico, Ibn ʿArabī parte de uma afirmação ontológica radical:
 
-> **Só há o Ser (al-Wujūd); tudo o mais é manifestação.**
+Em paráfrase didática, a existência das criaturas não é autossuficiente: depende do Real. Essa formulação editorial não é uma citação literal do autor.
 
 Nesse horizonte, o cosmos é compreendido como um conjunto de **níveis existenciais e imaginais**, estruturados segundo princípios espirituais. Entre os conceitos centrais dessa cosmologia estão:
 
 - a doutrina da **recriação contínua (tajdīd al-khalq)** – o universo é recriado a cada instante;
-- a compreensão do **tempo como categoria da percepção**, relativo e descontínuo;
-- a ideia de que cada nível do cosmos corresponde a **graus de consciência e presença**.
+- a compreensão do **tempo como relação**, sem existência autossubsistente, cuja interpretação não se reduz à percepção individual;
+- a articulação entre níveis cosmológicos, conhecimento e transformação, sem reduzir todo o cosmos a estados de consciência.
 
 Em vez de descrever apenas "coisas", Ibn ʿArabī descreve **modos de ser**. As esferas celestes, os céus, o Trono, o Pedestal, o mundo imaginal – tudo isso forma um mapa simbólico da relação entre o Real e a criação.
 
@@ -118,18 +119,11 @@ A cosmologia akbariana organiza o universo em diferentes níveis:
 - **Trono (al-ʿArsh) e Pedestal (al-Kursī)** – esferas simbólicas que indicam a abrangência da Misericórdia e da ordem cósmica;
 - **Mundo imaginal (ʿĀlam al-Mithāl)** – domínio intermediário, nem puramente espiritual, nem material, onde formas sutis se manifestam (visões, sonhos, símbolos reveladores).
 
-Cada um desses planos é, ao mesmo tempo:
-
-- um **nível da realidade**,
-- um **grau de consciência**,
-- e um **espelho** de capacidades presentes na própria alma humana.
+Esses esquemas articulam relações ontológicas e podem ter correspondências com capacidades humanas. Isso não significa que cada princípio seja apenas um estado mental nem que exista uma única lista uniforme em todas as obras. As metáforas de escrita, espelho e hierarquia enfatizam aspectos diferentes.
 
 ### 1.2.3. A criação em seis dias e o "Sábado eterno"
 
-Ibn ʿArabī retoma a afirmação corânica de que o mundo foi criado em **seis dias**, mas interpreta esses "dias" de forma **metafísica**, não cronológica:
-
-- os **seis dias** exprimem **etapas ontológicas** da preparação da criação;
-- o **sétimo dia**, chamado "Sábado eterno", corresponde ao **plano em que a criação se torna perceptível** para nós.
+Na interpretação da semana cósmica desenvolvida por Mohamed Haj Yousef a partir de Ibn ʿArabī, os **seis dias** de preparação e o **Sábado Eterno** de manifestação não formam simplesmente um calendário terrestre. Essa leitura deve ser identificada como reconstrução interpretativa, não como exposição incontroversa de todos os usos de “dia” no autor. O sábado também não é repouso por cansaço nem sinônimo da Essência divina.
 
 Assim, a criação é compreendida como um processo **sempre atual**, no qual o Real manifesta e renova o cosmos instante a instante.
 
@@ -139,7 +133,7 @@ Assim, a criação é compreendida como um processo **sempre atual**, no qual o 
 
 Embora a cosmologia científica e a cosmologia sufi operem em registros distintos, é possível perceber alguns **paralelos formais**:
 
-- A física moderna reconhece que o universo teve um **início físico (Big Bang)**; Ibn ʿArabī fala de um **princípio metafísico** e de uma criação renovada a cada instante.
+- A cosmologia física reconstrói uma fase primordial quente e densa; Ibn ʿArabī investiga a dependência ontológica da criação. Uma história física e uma relação metafísica não são a mesma explicação.
 - A Relatividade Geral descreve um **espaço-tempo dinâmico e relativo**; Ibn ʿArabī afirma que o tempo é **relativo à percepção e ao nível ontológico**.
 - A física quântica sugere que a realidade fundamental não é intuitiva, envolvendo discretização, indeterminação e não-localidade; Ibn ʿArabī descreve um universo **imaginal e simbólico**, onde as formas emergem de possibilidades eternas.
 
@@ -198,9 +192,41 @@ O próximo texto é o **Artigo 2 – Fundamentos da Cosmologia Científica Moder
 
 [/fundamentos-cosmologia-cientifica-e-dialogo-com-ibn-arabi/](/fundamentos-cosmologia-cientifica-e-dialogo-com-ibn-arabi/)
 
-### Referências bibliográficas
+## 1.6. Quem é Ibn ʿArabī e por que seu contexto importa?
 
-- **Ibn ʿArabī – Time and Cosmology** – Mohamed Haj Yousef. [Disponível na Amazon](https://www.amazon.com/Ibn-Arab%C3%AE-Cosmology-Culture-Civilization/dp/0415664012).
-- **Time and Eternity: Exploring God’s Relationship to Time** – William Lane Craig. [Disponível na Amazon](https://www.amazon.com/Time-Eternity-Exploring-Gods-Relationship/dp/1581342411).
-- **Mystical Astrology According to Ibn ʿArabi** – Titus Burckhardt. [Disponível na Amazon](https://www.amazon.com/Mystical-Astrology-According-Arabi-Burckhardt/dp/1887752439).
-- **Introduction to Astronomy and Cosmology** – Ian Morison. [Disponível na Amazon](https://www.amazon.com/Introduction-Astronomy-Cosmology-Manchester-Physics/dp/0470033339).
+Ibn ʿArabī nasceu em Múrcia em 1165 e morreu em Damasco em 1240. Sua trajetória atravessou o Ocidente islâmico, o norte da África e o Oriente. Não escreveu fora das ciências religiosas de seu tempo: comentário corânico, tradições proféticas, direito e disciplina espiritual fazem parte do horizonte de sua investigação.
+
+Isso impede duas reduções opostas. A primeira o transforma em um pensador que teria dispensado a religião em nome de uma unidade abstrata. A segunda reduz a amplitude de sua reflexão a uma lista de afirmações dogmáticas sem elaboração. Em suas obras, conhecer implica realizar: reconhecer o direito de cada realidade e responder adequadamente a ela.
+
+As *Futūḥāt al-Makkiyya* e os *Fuṣūṣ al-Ḥikam* são referências distintas. A primeira obra desenvolve um vasto percurso de conhecimento; a segunda articula sabedorias proféticas numa composição concentrada. A recepção posterior, especialmente com al-Qūnawī, sistematizou temas de modos que não devem ser retroprojetados sem distinção.
+
+## 1.7. Quatro camadas de leitura
+
+Para aprofundar o estudo, separe **texto primário**, **tradução**, **interpretação de um pesquisador** e **aplicação editorial contemporânea**. Uma imagem de computador, por exemplo, pode ajudar um leitor atual a pensar determinação, mas não pertence por isso ao vocabulário do autor medieval.
+
+Essa distinção também vale para a expressão *waḥdat al-wujūd*. Embora amplamente associada à tradição akbariana, não foi usada pelo próprio Ibn ʿArabī como nome de sua doutrina, conforme observa Chittick. Empregar o rótulo não é proibido; é necessário reconhecer sua história e evitar que substitua a leitura dos argumentos.
+
+A divisão “ciência pergunta como, metafísica pergunta por quê” deve ser tomada apenas como orientação inicial. A ciência também oferece explicações causais, e uma tradição religiosa também pode fazer afirmações sobre acontecimentos. O critério mais preciso é perguntar qual objeto se investiga, como a afirmação se justifica e o que poderia mostrar um erro.
+
+## 1.8. Existência dependente não é irrealidade
+
+Uma criatura pode ser efetiva sem ser autossuficiente. Essa frase abre uma questão decisiva: é preciso possuir o fundamento de si para ser real? A ontologia akbariana responde examinando a dependência, não simplesmente declarando que o mundo é uma ilusão sem consequências.
+
+O *tajallī* torna uma forma reconhecível sem esgotar o Real. A imagem do espelho permite entrever a relação: há presença de uma imagem, mas a fonte não é consumida por ela. O espelho é analogia, não mecanismo. O leitor deve perguntar em qual aspecto a comparação ajuda e onde deixa de funcionar.
+
+Também convém corrigir uma simplificação frequente: os níveis cosmológicos não são apenas estados psicológicos. Para o autor, os esquemas têm alcance ontológico e incorporam o conhecimento celeste de sua época. Uma leitura espiritual atual pode reinterpretar esse material, mas deve identificar sua própria intervenção.
+
+## 1.9. Uma leitura que transforma a conduta
+
+A ampliação do conhecimento não deveria produzir a sensação de possuir uma chave secreta superior à de todos os outros. Se nenhuma forma esgota o Real, a humildade intelectual é uma consequência importante. Isso não significa que toda interpretação seja igualmente boa: algumas leem melhor a língua, as fontes e os argumentos.
+
+A singularidade do instante pode estimular atenção, mas não apaga compromissos. Uma experiência de unidade não torna desnecessário reparar uma injustiça. Conhecer relações exige responder a elas: esse é o elo entre cosmologia e vida ética.
+
+**Questões para estudo:** que diferença existe entre começo cronológico e dependência? Que parte de uma frase pertence à fonte e que parte foi acrescentada pelo intérprete? Uma manifestação pode revelar algo e, ao mesmo tempo, limitar nosso reconhecimento?
+
+### Referências comentadas
+
+- CHITTICK, William C. [Ibn ‘Arabī](https://plato.stanford.edu/entries/ibn-arabi/), seções 1–3: vida, método, recepção e ontologia. Fonte acadêmica consultada para esta ampliação.
+- NASA. [Overview — Universe](https://science.nasa.gov/universe/overview/): base institucional para o panorama físico.
+- CHITTICK, William C. *The Sufi Path of Knowledge* (1989). Bibliografia para aprofundamento, não cotejo integral realizado aqui.
+- YOUSEF, Mohamed Haj. *Ibn ʿArabī: Time and Cosmology* (2007). Leitura especializada que deve permanecer identificada como interpretação.
