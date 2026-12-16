@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/glossario-cosmologia-sufi.jpg
+image_alt: "Livro aberto e astrolábio sob as fases da Lua"
 title: "Glossário de Termos da Cosmologia Sufi segundo Ibn ʿArabī"
 date: 2025-12-10 10:00:00 -0300
 seo_title: "Glossário de Cosmologia Sufi de Ibn ʿArabī"
@@ -32,6 +33,8 @@ Este glossário acompanha o [guia da coleção](/guia-da-serie-cosmologia-sufi-i
 A transliteração usa ʿ para a consoante ʿayn, ʾ para hamza e sinais como ā e ī para vogais longas. Variações editoriais não indicam necessariamente palavras diferentes. Evitamos deduzir doutrinas apenas de raízes linguísticas: conhecer uma etimologia não basta para conhecer o uso filosófico de uma palavra.
 
 ## 1. Métodos e campos de investigação
+
+{% include post-illustration.html file="glossario-cosmologia-sufi-detalhe.jpg" alt="Estantes de livros encadernados em couro" %}
 
 ### Cosmologia e metafísica
 

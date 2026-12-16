@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/tempo-recriacao-cosmo.jpg
+image_alt: "Estudioso diante de espirais de luz no céu"
 title: "O Tempo em Ibn ʿArabī e a Recriação Contínua do Cosmos"
 date: 2025-12-30 10:00:00 -0300
 seo_title: "O Tempo em Ibn ʿArabī e a Doutrina da Recriação Contínua (Tajdīd al-Khalq)"
@@ -46,6 +47,8 @@ Yousef destaca distinções entre o tempo vinculado aos movimentos naturais e ou
 A diferença entre uma hora medida e uma hora sentida pode servir de preparação pedagógica, mas não esgota uma cosmologia que discute almas, esferas e atividade divina. Também seria anacrônico atribuir ao autor medieval, sem demonstração textual, a explicação heliocêntrica moderna dos ciclos que ele descreve.
 
 ## 2. Renovação da criação e não repetição
+
+{% include post-illustration.html file="tempo-recriacao-cosmo-detalhe.jpg" alt="Gotas formam círculos que se cruzam na superfície da água" %}
 
 A doutrina de **tajdīd al-khalq** afirma a renovação da criação. Sua importância está em deslocar a criação de um episódio remoto para uma relação sempre atual. Um ser dependente não se torna autossuficiente apenas por ter existido no instante anterior.
 

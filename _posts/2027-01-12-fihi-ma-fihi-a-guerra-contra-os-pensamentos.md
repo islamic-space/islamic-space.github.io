@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-a-guerra-contra-os-pensamentos.jpg
+image_alt: "Espelho ornamentado reflete um jardim"
 title: "A maior das batalhas é contra os próprios pensamentos: o musk, o anjo e o animal"
 date: 2027-01-12 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi: o jihad maior contra os pensamentos, o musk do cervo, as três classes de criaturas e a centelha no algodão"
@@ -38,6 +39,8 @@ Quando o *mindset* de uma pessoa está quebrado — quando ela vive desespero pr
 Um único pensamento invisível pode ser mais poderoso que um exército: um rei que governa milhões aparenta força total — tudo sob controle. Mas um pequeno pensamento de inveja ou insegurança, invisível, pode tirar-lhe o sono por noites. Rei do mundo exterior, torna-se **prisioneiro de um pensamento frágil no interior** — e esse pensamento pode aprisionar milhões junto com ele. Somos cuidadosos com inimigos visíveis e não temos filtro algum para os pensamentos que nascem dentro.
 
 # 2. O musk do cervo
+
+{% include post-illustration.html file="fihi-ma-fihi-a-guerra-contra-os-pensamentos-detalhe.jpg" alt="Cervo entre flores e árvores junto a uma cascata" %}
 
 Por que caímos tão facilmente no engano dos pensamentos? Porque esquecemos a diferença entre a coisa e seus atributos. Rumi compara o mundo e seus prazeres ao **perfume do musk**: o néctar seduz, mas é passageiro. O insensato corre atrás do aroma que flutua no ar e o toma por destino; o sábio sabe que o perfume um dia acaba — e segue o rastro **até a própria fonte, a realidade**.
 

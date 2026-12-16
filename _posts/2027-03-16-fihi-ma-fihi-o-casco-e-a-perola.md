@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-o-casco-e-a-perola.jpg
+image_alt: "Pérola reluz no interior de uma concha submersa"
 title: "O casaco de pele e a pérola: forma, essência e o mergulho final — conclusão da série"
 date: 2027-03-16 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi: o hammam como metáfora do mundo, o casaco de pele, o mergulhador de pérolas — conclusão da série sobre os discursos de Rumi"
@@ -29,6 +30,8 @@ Este artigo integra a série **"Fihi-Ma-Fihi — Os Discursos de Rumi"**, desenv
 ---
 
 # 1. O hammam: sentir o calor sem ver o fogo
+
+{% include post-illustration.html file="fihi-ma-fihi-o-casco-e-a-perola-detalhe.jpg" alt="Vapor se eleva da piscina de um hammam revestido de azulejos" %}
 
 Chegamos ao ponto mais profundo da jornada: a diferença entre **forma e essência** — *ẓāhir* e *bāṭin*.
 

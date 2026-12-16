@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/estrutura-cosmologia-sufi.jpg
+image_alt: "Círculos concêntricos entre nuvens e arcos ornamentados"
 title: "Estrutura da Cosmologia Sufi segundo Ibn ʿArabī"
 date: 2025-12-23 10:00:00 -0300
 seo_title: "Estrutura da Cosmologia Sufi segundo Ibn ʿArabī: Níveis da Realidade e Mundo Imaginal"
@@ -63,6 +64,8 @@ Essa visão sustenta a doutrina da **unidade do Ser** (de que falaremos mais adi
 ---
 
 ## 3.2. A "Nuvem" (al-ʿAmā’): o estado pré-cósmico
+
+{% include post-illustration.html file="estrutura-cosmologia-sufi-detalhe.jpg" alt="Nuvem luminosa suspensa na escuridão" %}
 
 O primeiro "véu" onde o Real se deixa entrever enquanto possibilidade de criação é o que Ibn ʿArabī chama de **al-ʿAmā’**, frequentemente traduzido como "Nuvem" ou "Neblina" metafísica.
 

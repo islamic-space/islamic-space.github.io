@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-os-limites-da-logica.jpg
+image_alt: "Porta entreaberta para um jardim iluminado"
 title: "Os limites da lógica: a alquimia do atrito, o GPS da razão e o debate entre Iblis e Adão"
 date: 2027-01-26 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi: a alquimia interna do atrito, os limites da lógica (alfaiate, médico, GPS), Iblis versus Adão e o intelecto parcial e universal"
@@ -30,6 +31,8 @@ Este artigo integra a série **"Fihi-Ma-Fihi — Os Discursos de Rumi"**, desenv
 ---
 
 # 1. A pessoa difícil como vestimenta
+
+{% include post-illustration.html file="fihi-ma-fihi-os-limites-da-logica-detalhe.jpg" alt="Manto bordado pendurado na parede" %}
 
 Rumi não normaliza permanecer em abuso físico ou emocional — ele fala de um **mecanismo interno, uma alquimia interior**. Ao lidar com uma pessoa difícil, veja-a como uma **vestimenta**: a roupa retém sobre si o sol e a poeira do ambiente para que o corpo permaneça protegido.
 

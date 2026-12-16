@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/introducao-cosmologia-sufi-completa.jpg
+image_alt: "Mandala de círculos estrelados entre arcos"
 title: "Introdução à Cosmologia Científica e à Cosmologia Islâmica Sufi segundo Ibn ʿArabī"
 date: 2025-11-25 10:00:00 -0300
 seo_title: "Introdução à Cosmologia Científica e à Cosmologia Sufi segundo Ibn ʿArabī"
@@ -47,6 +48,8 @@ Este texto oferece uma leitura integrada da cosmologia de Ibn ʿArabī, com aten
 Para leitura em capítulos, consulte o [guia completo da coleção](/guia-da-serie-cosmologia-sufi-ibn-arabi/). O [glossário](/glossario-cosmologia-sufi-ibn-arabi/) esclarece os termos árabes. A exposição é uma síntese editorial apoiada nas fontes secundárias indicadas; não é tradução integral das obras nem substitui o cotejo de suas edições.
 
 ## 1. Um autor medieval, não um físico contemporâneo antecipado
+
+{% include post-illustration.html file="introducao-cosmologia-sufi-completa-detalhe.jpg" alt="Vista noturna de uma cidade andaluza através de uma arcada" %}
 
 Muḥyī al-Dīn Ibn ʿArabī nasceu em Múrcia em 1165 e morreu em Damasco em 1240. Sua formação e suas viagens o ligaram ao Ocidente islâmico, ao norte da África e ao Oriente. Sua escrita atravessa comentário corânico, tradições proféticas, direito, espiritualidade e reflexão sobre a existência. Separar uma suposta “metafísica pura” de todo esse ambiente pode tornar o texto mais familiar ao leitor moderno, mas menos fiel ao autor.
 

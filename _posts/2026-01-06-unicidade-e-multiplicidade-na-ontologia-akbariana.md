@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/unicidade-multiplicidade.jpg
+image_alt: "Raios dourados ligam uma luz central a múltiplos círculos"
 title: "Unicidade e Multiplicidade na Ontologia Akbariana da Existência"
 date: 2026-01-06 10:00:00 -0300
 seo_title: "Unicidade e Multiplicidade em Ibn ʿArabī: A Ontologia Akbariana da Existência"
@@ -103,6 +104,8 @@ A manifestação torna patentes as determinações das coisas conhecidas por Deu
 ---
 
 ## 5.4. Manifestação (tajallī) e Nomes Divinos
+
+{% include post-illustration.html file="unicidade-multiplicidade-detalhe.jpg" alt="Um único sol se reflete em várias tigelas" %}
 
 O tornar-se patente de uma manifestação é chamado **tajallī** (autodesvelamento). O vocabulário de Essência, atributos, Nomes e ações recebe desenvolvimentos diferentes na tradição. Não basta dividi-lo em duas caixas rígidas: a Essência não é circunscrita por uma forma conhecida, enquanto os Nomes permitem articular relações reconhecíveis sem se tornarem entidades autônomas.
 

@@ -1,6 +1,7 @@
 ---
 layout: post
-image: posts/fihi-ma-fihi-serie.jpg
+image: posts/fihi-ma-fihi-os-veus-que-nos-protegem.jpg
+image_alt: "Luz do sol filtrada por cortinas bordadas"
 title: "Os véus que nos protegem: a mosca no mel, o leão e o veado — a dissolução do eu"
 date: 2027-01-05 10:00:00 -0300
 seo_title: "Fihi-Ma-Fihi: os véus do desejo, 'eu sou Deus', a mosca no mel e a dissolução do ego (fanā)"
@@ -48,6 +49,8 @@ E o mundo sem forma? Um filósofo perguntou a um sábio: qual é a forma da saú
 O grito místico *"eu sou Deus"* costuma ser lido como auge do ego. Rumi inverte: quando alguém diz "eu sou servo de Deus", ainda afirma **dois** existentes — Deus e o próprio eu, mantendo viva uma identidade separada. Dizer "eu sou Deus" é declarar: **"meu próprio ser não existe de modo algum; o que existe é apenas a única Realidade"**. É a negação completa de si — a *fanā*, a imersão total.
 
 ## 3.1. A mosca no mel
+
+{% include post-illustration.html file="fihi-ma-fihi-os-veus-que-nos-protegem-detalhe.jpg" alt="Fio de mel dourado escorre para uma tigela" %}
 
 Uma mosca voando é um ser livre: asas, cabeça e corpo se movem separadamente. Mas quando mergulha completamente numa tigela de mel, todas as suas partes entram num único estado — nenhum movimento ou esforço próprio resta; **qualquer ação passa a ser ação do mel**.
 

@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/guia-cosmologia-sufi.jpg
+image_alt: "Esferas celestes sobre uma cidade entre montanhas"
 title: "Guia da Série: Introdução à Cosmologia Sufi segundo Ibn ʿArabī"
 date: 2025-12-02 10:00:00 -0300
 seo_title: "Guia da Série sobre Cosmologia Sufi de Ibn ʿArabī e Cosmologia Científica"
@@ -42,6 +43,8 @@ O conjunto reúne **15 textos**: este guia, um glossário, cinco capítulos intr
 Essas distinções orientam a leitura desde os capítulos básicos até o exame das aproximações com a mecânica quântica.
 
 ## 2. Percurso introdutório
+
+{% include post-illustration.html file="guia-cosmologia-sufi-detalhe.jpg" alt="Trilha entre montanhas em direção ao observatório" %}
 
 | Etapa | Texto | Pergunta orientadora |
 |---|---|---|

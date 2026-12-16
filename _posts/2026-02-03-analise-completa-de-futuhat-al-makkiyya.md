@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/futuhat-makkiyya.jpg
+image_alt: "Manuscrito iluminado diante de Meca"
 title: "Uma Visão de Conjunto da Obra Futūḥāt al-Makkiyya"
 date: 2026-02-03 10:00:00 -0300
 seo_title: "Futūḥāt al-Makkiyya de Ibn ʿArabī: Estrutura, Temas e Caminhos de Leitura"
@@ -29,6 +30,8 @@ As *al-Futūḥāt al-Makkiyya*, traduzidas como **As Aberturas de Meca** ou **A
 Este estudo integra o [guia da coleção](/guia-da-serie-cosmologia-sufi-ibn-arabi/). Seu propósito é oferecer um mapa de leitura, não prometer uma análise exaustiva da obra. Os termos técnicos estão no [glossário](/glossario-cosmologia-sufi-ibn-arabi/).
 
 ## 1. Uma obra composta e revista ao longo da vida
+
+{% include post-illustration.html file="futuhat-makkiyya-detalhe.jpg" alt="Manuscritos ornamentados e cálamos sobre uma mesa" %}
 
 Ibn ʿArabī iniciou a obra em Meca em 1202. Segundo Stephen Hirtenstein, a primeira redação foi concluída em 1231 e a segunda em 1238. Essa história importa: não estamos diante de notas improvisadas reunidas depois da morte do autor, mas de um projeto revisto por ele. A existência de duas redações também exige atenção às edições e aos testemunhos manuscritos.
 

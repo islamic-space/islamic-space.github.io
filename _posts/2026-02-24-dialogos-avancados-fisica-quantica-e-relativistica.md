@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/fisica-quantica-relatividade.jpg
+image_alt: "Duas figuras observam um céu atravessado por ondas luminosas"
 title: "Diálogos Avançados entre a Física Quântica, a Relatividade e Ibn ʿArabī"
 date: 2026-02-24 10:00:00 -0300
 seo_title: "Física Quântica, Relatividade e Ibn ʿArabī: Diálogos Avançados"
@@ -48,6 +49,8 @@ A recriação contínua, em Ibn ʿArabī, trata da dependência e da novidade da
 A pergunta filosófica aproveitável é: o que sustenta a permanência de algo que muda? A resposta sufi e a modelagem física não precisam ter o mesmo objeto para tornar essa pergunta mais clara.
 
 ## 3. Emaranhamento, EPR e Bell
+
+{% include post-illustration.html file="fisica-quantica-relatividade-detalhe.jpg" alt="Dois pontos luminosos ligados por ondas em uma composição abstrata" %}
 
 O argumento EPR questionou a completude da descrição quântica. O trabalho posterior de Bell permitiu distinguir experimentalmente previsões quânticas de determinadas famílias de explicações por variáveis ocultas locais. Os experimentos reconhecidos pelo Nobel de Física de 2022 estabeleceram violações de desigualdades de Bell.
 

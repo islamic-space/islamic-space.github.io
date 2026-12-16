@@ -1,6 +1,7 @@
 ---
 layout: post
 image: posts/introducao-cosmologia-sufi.jpg
+image_alt: "Galáxia espiral ao lado de uma composição geométrica dourada"
 title: "Introdução: Cosmologia Científica e Cosmologia Sufi segundo Ibn ʿArabī"
 date: 2025-12-09 10:00:00 -0300
 seo_title: "Introdução à Cosmologia Científica e à Cosmologia Sufi de Ibn ʿArabī"
@@ -54,6 +55,8 @@ O objetivo não é confundir planos (não se trata de "fazer física sufi"), mas
 ---
 
 ## 1.1. A Cosmologia Científica: o estudo físico do universo
+
+{% include post-illustration.html file="introducao-cosmologia-sufi-detalhe.jpg" alt="Telescópio de latão voltado para o céu estrelado" %}
 
 A cosmologia científica contemporânea considera o universo como **um sistema físico regido por leis mensuráveis**. Seu ponto de partida são:
 
